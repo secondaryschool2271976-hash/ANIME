@@ -10,6 +10,8 @@ const CATALOGUE_URL = 'catalogue.json';
 
 /* ---------- روابط درايف ---------- */
 const drivePreview  = id => 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/preview';
+const DRIVE_PROXY  = 'https://anime-stream.abdulrahman-anime.workers.dev/';
+const proxied = id => DRIVE_PROXY + '?id=' + encodeURIComponent(id);
 const driveDownload = id => 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(id);
 const driveThumb    = id => 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w800';
 
@@ -481,10 +483,28 @@ function renderPlayer() {
       </div>`;
   } else if (state.playing || state.forcePlay) {
     stage.innerHTML = `
-      <iframe src="${esc(drivePreview(file.drive_id))}"
-              allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-              allowfullscreen referrerpolicy="no-referrer"
-              title="${esc(anime.title + ' — الحلقة ' + episode.number)}"></iframe>`;
+      <video id="stageVideo" controls autoplay playsinline preload="metadata"
+             style="width:100%;height:100%;display:block;background:#000"
+             src="${esc(proxied(file.drive_id))}"
+             title="${esc(anime.title + ' — الحلقة ' + episode.number)}"></video>`;
+    const stageVideo = stage.querySelector('#stageVideo');
+    if (stageVideo) {
+      stageVideo.addEventListener('ended', () => {
+        if (track && state.partIdx < track.parts - 1) {
+          state.partIdx += 1;
+          state.playing = true;
+          state.forcePlay = false;
+          renderPlayer();
+        }
+      });
+      stageVideo.addEventListener('error', () => {
+        stage.innerHTML = `
+          <iframe src="${esc(drivePreview(file.drive_id))}"
+                  allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+                  allowfullscreen referrerpolicy="no-referrer"
+                  title="${esc(anime.title + ' — الحلقة ' + episode.number)}"></iframe>`;
+      });
+    }
   } else {
     const bg = anime.poster ? `style="background-image:url('${esc(anime.poster)}')"` : '';
     stage.innerHTML = `

@@ -1,0 +1,4047 @@
+{
+ "updated": "2026-12-18",
+ "anime": [
+  {
+   "title": "كوسوريا نو هيتوريغوتو",
+   "alt": [
+    "Kusuriya no Hitorigoto"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c2d4a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231b1020%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E8%96%AC%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EKUSURIYA%20NO%20HITORIGOTO%3C%2Ftext%3E%20%3Ctext%20y%3D%22526%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D9%83%D9%88%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%20%D9%86%D9%88%3C%2Ftext%3E%3Ctext%20y%3D%22594%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D9%87%D9%8A%D8%AA%D9%88%D8%B1%D9%8A%D8%BA%D9%88%D8%AA%D9%88%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1XYDp88QA0e3Z2kz8zfo-p04d4SjoTRPz",
+         "name": "Kusuriya no Hitorigoto-S1E01 [1080p].mp4",
+         "size": 1335626236
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1z_NghkRGVANL_EjwLYMliKm2pxc_Kd-x",
+         "name": "Kusuriya no Hitorigoto-S1E01 [720p].mp4",
+         "size": 740272405
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1BQIqBobu4vpFoJ5HGOBG5pznytRE9Vt9",
+         "name": "Kusuriya no Hitorigoto-S1E02 [1080p].mp4",
+         "size": 1307065519
+        },
+        {
+         "quality": "720p",
+         "drive_id": "13WQX1NInwD5kHQTzGzXIDrt7e67z6_ek",
+         "name": "Kusuriya no Hitorigoto-S1E02 [720p].mp4",
+         "size": 639035409
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "15gyZcbaEz85IcJnJ49djDqSDQDR2Npj_",
+         "name": "Kusuriya no Hitorigoto-S1E03 [1080p].mp4",
+         "size": 1311918185
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1ZMk0jRMctLx9gv9JwgUdDLy2JXHxkKtG",
+         "name": "Kusuriya no Hitorigoto-S1E03 [720p].mp4",
+         "size": 690274240
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1T0uuQf6jXSNOXDiqoToA12SrVC3QaCN2",
+         "name": "Kusuriya no Hitorigoto-S1E04 [1080p].mp4",
+         "size": 1355626659
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1YtEkXig8FI0-b_T9LZtHLRQpeka2qBaN",
+         "name": "Kusuriya no Hitorigoto-S1E04 [720p].mp4",
+         "size": 720217822
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1jmkEB1G573-Cid_16FRKJXInM_Uobe4o",
+         "name": "Kusuriya no Hitorigoto-S1E05 [1080p].mp4",
+         "size": 1303994315
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Fs-XMgpeoWtaR6p5As2CRDV0F8gaGgd1",
+         "name": "Kusuriya no Hitorigoto-S1E05 [720p].mp4",
+         "size": 683025601
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1rtVN7Q7MIVaZmI-hdFod7ibeQ52LaYku",
+         "name": "Kusuriya no Hitorigoto-S1E05 [480p].mp4",
+         "size": 345637543
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1T3i-nQYTJZDpt_eteUwKFh4jaNnnMtef",
+         "name": "Kusuriya no Hitorigoto-S1E06 [1080p].mp4",
+         "size": 1427543336
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1KELQxuHaLpo9HNvS75MzA5WpNMM49RAK",
+         "name": "Kusuriya no Hitorigoto-S1E06 [720p].mp4",
+         "size": 736220456
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1d3GBKiHNVswvOsn0ycsoZSpi711slAQh",
+         "name": "Kusuriya no Hitorigoto-S1E07 [1080p].mp4",
+         "size": 1246114583
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1pt4-qykxxa4Dk3zBe4PBmk9JMXYpIy8c",
+         "name": "Kusuriya no Hitorigoto-S1E07 [720p].mp4",
+         "size": 670246716
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1qWcUs6pwRzWChrpe9pSqQSexewl7Rw3F",
+         "name": "Kusuriya no Hitorigoto-S1E08 [1080p].mp4",
+         "size": 1284710308
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1CDNVFMdQVmzLXFyXigd4ry0fZtIKz5om",
+         "name": "Kusuriya no Hitorigoto-S1E08 [720p].mp4",
+         "size": 754881365
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1gJQ3OVnQe0poKcMX0c2umiAWzR_nvIjJ",
+         "name": "Kusuriya no Hitorigoto-S1E09 [1080p].mp4",
+         "size": 1314968789
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1BPS4n-IHFjq4M5xDmr3q_rJbY4hv8OI5",
+         "name": "Kusuriya no Hitorigoto-S1E09 [720p].mp4",
+         "size": 667306811
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1-Lp2XlIDgw9oSsvqV48KBVcIAhyMV_Ar",
+         "name": "Kusuriya no Hitorigoto-S1E10 [1080p].mp4",
+         "size": 1428239548
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1C27ioVO8N16D3yCWo8MXD2jyTyJWyy36",
+         "name": "Kusuriya no Hitorigoto-S1E10 [720p].mp4",
+         "size": 707787693
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1z71gvCZADSH8f7l7xp5Hh4sOw9DmD6ye",
+         "name": "Kusuriya no Hitorigoto-S1E10 [480p].mp4",
+         "size": 306435206
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Ni8OiESV0RDc5pYuxf5mn64x2cr6G2Zs",
+         "name": "Kusuriya no Hitorigoto-S1E11 [1080p].mp4",
+         "size": 1370488022
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1hhv_ZdUCV6yapugnvsNG1PW0tZD64JaA",
+         "name": "Kusuriya no Hitorigoto-S1E11 [720p].mp4",
+         "size": 652774370
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bFklfaNSZUZrs2_wa_yF5v_3TXBDI5XH",
+         "name": "Kusuriya no Hitorigoto-S1E12 [1080p].mp4",
+         "size": 1251532314
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1v9z9UFOHKY19dnUjQbCkepNB-BHf6LAq",
+         "name": "Kusuriya no Hitorigoto-S1E12 [720p].mp4",
+         "size": 709404859
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1e4T8oc9o0xSib5Rz43wxFh68LDtwdpRU",
+         "name": "Kusuriya no Hitorigoto-S1E13 [1080p].mp4",
+         "size": 1470835822
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1BpRAgHLyINdjdNf5PGo90cIWig6tvO2N",
+         "name": "Kusuriya no Hitorigoto-S1E13 [720p].mp4",
+         "size": 725946584
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1VtOECSJaQ2Rhy-AAFYGtpjJPhDRAid5J",
+         "name": "Kusuriya no Hitorigoto-S1E14 [1080p].mp4",
+         "size": 1332135379
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1voG85eTDFaLs6mu4LwIUInkkSc_Cewf2",
+         "name": "Kusuriya no Hitorigoto-S1E14 [720p].mp4",
+         "size": 673749273
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "16QcQo8UI5yhmbhr2_YOhBIXO1uAhiA6Y",
+         "name": "Kusuriya no Hitorigoto-S1E15 [1080p].mp4",
+         "size": 1386305684
+        },
+        {
+         "quality": "720p",
+         "drive_id": "11rO8n04PedSOaz44ek_1c_E1GKwANysk",
+         "name": "Kusuriya no Hitorigoto-S1E15 [720p].mp4",
+         "size": 757295430
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1eE2wQMQ6k62kVAHUkw3E4fVIXI25-ycj",
+         "name": "Kusuriya no Hitorigoto-S1E15 [480p].mp4",
+         "size": 316051610
+        }
+       ]
+      },
+      {
+       "number": 16,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "16o_zMkyt7lko7lx1vDRDn7inkdXnFrKK",
+         "name": "Kusuriya no Hitorigoto-S1E16 [1080p].mp4",
+         "size": 1327601296
+        },
+        {
+         "quality": "720p",
+         "drive_id": "18q3pR6G4hu59v-tQxvVVCn3yMXwfLpJe",
+         "name": "Kusuriya no Hitorigoto-S1E16 [720p].mp4",
+         "size": 728268331
+        }
+       ]
+      },
+      {
+       "number": 17,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Dk0xiMV3B46xR9tQgNoGvA5r0Z4u1gAK",
+         "name": "Kusuriya no Hitorigoto-S1E17 [1080p].mp4",
+         "size": 1270602236
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1EBDDOH2BP1rzZ-HksbgAMmxUVwCZcmsb",
+         "name": "Kusuriya no Hitorigoto-S1E17 [720p].mp4",
+         "size": 637703296
+        }
+       ]
+      },
+      {
+       "number": 18,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bC9hwSLLW2oawwPSKvDg3eMkxVrVMa4t",
+         "name": "Kusuriya no Hitorigoto-S1E18 [1080p].mp4",
+         "size": 1276583790
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1hf4EAaomE1pnEHCB1MqHpjVA3Z-gs_5u",
+         "name": "Kusuriya no Hitorigoto-S1E18 [720p].mp4",
+         "size": 689922746
+        }
+       ]
+      },
+      {
+       "number": 19,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "13OpB8et8yRpfVrLCz3ZajGwLwLrBwhGy",
+         "name": "Kusuriya no Hitorigoto-S1E19 [1080p].mp4",
+         "size": 1412075571
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dp8bCk3kfgGzg96R4YbxkRKImaOPLzB8",
+         "name": "Kusuriya no Hitorigoto-S1E19 [720p].mp4",
+         "size": 637077376
+        }
+       ]
+      },
+      {
+       "number": 20,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "16azQI9AKWAuHqPipjv6ZqoUg1eJHyzkf",
+         "name": "Kusuriya no Hitorigoto-S1E20 [1080p].mp4",
+         "size": 1310214659
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1BO2M2pEbtY_6_K0-ILCQCMjkHPChnLrg",
+         "name": "Kusuriya no Hitorigoto-S1E20 [720p].mp4",
+         "size": 708545257
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1PuzhCLmXpk5Nyru5mRzT2S56OtIwcYFU",
+         "name": "Kusuriya no Hitorigoto-S1E20 [480p].mp4",
+         "size": 346337223
+        }
+       ]
+      },
+      {
+       "number": 21,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1K9dwJPiyX3jzQWm6t8CmOpkrZyD4Go3S",
+         "name": "Kusuriya no Hitorigoto-S1E21 [1080p].mp4",
+         "size": 1438791043
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1scns-JB8LgkwzQAA-tuJdbj1ngkNJH3r",
+         "name": "Kusuriya no Hitorigoto-S1E21 [720p].mp4",
+         "size": 720900681
+        }
+       ]
+      },
+      {
+       "number": 22,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1uci8Po7wuTPJkScI5RwK1BhKv_Sa7Oup",
+         "name": "Kusuriya no Hitorigoto-S1E22 [1080p].mp4",
+         "size": 1283458820
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1oiDd28iycPhm5Bz_on-rRKdivp__RTdq",
+         "name": "Kusuriya no Hitorigoto-S1E22 [720p].mp4",
+         "size": 751300581
+        }
+       ]
+      },
+      {
+       "number": 23,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1_xIlDFrZLq4mFWSrND4L1MBCkBmYD2AL",
+         "name": "Kusuriya no Hitorigoto-S1E23 [1080p].mp4",
+         "size": 1420452984
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1YfOHAeBWJ59jAOEYDpWZNKCMUURSLT2y",
+         "name": "Kusuriya no Hitorigoto-S1E23 [720p].mp4",
+         "size": 715234664
+        }
+       ]
+      },
+      {
+       "number": 24,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "11x0Te1HN7wWmCkCAYg6pMnCcJUAAIc-z",
+         "name": "Kusuriya no Hitorigoto-S1E24 [1080p].mp4",
+         "size": 1358065997
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1r30X9WZCHzWhPpGptK_dNcUG5fpWhWan",
+         "name": "Kusuriya no Hitorigoto-S1E24 [720p].mp4",
+         "size": 739760488
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "الموسم الثاني",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1koizspZ3vth-B5Hj8sJx2uKBgi3ZOQe4",
+         "name": "Kusuriya no Hitorigoto-S2E01 [1080p].mp4",
+         "size": 1303076656
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1HGaQ84N92xkszmVay7Zd5uP7tiIPTcAa",
+         "name": "Kusuriya no Hitorigoto-S2E01 [720p].mp4",
+         "size": 753095234
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1YZjpl0PV-5tizi6uDN9JO-vRdr7BudD4",
+         "name": "Kusuriya no Hitorigoto-S2E02 [1080p].mp4",
+         "size": 1332971069
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1c9aTk4o3xerr29wG5ipRDzj6eW-Bx63e",
+         "name": "Kusuriya no Hitorigoto-S2E02 [720p].mp4",
+         "size": 710763763
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Aow7eD-HKttRlKzHFabNm_VnrDOhD1KW",
+         "name": "Kusuriya no Hitorigoto-S2E03 [1080p].mp4",
+         "size": 1256255326
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Rv2umwXduT8nfpEE-mohVdKBtwYpACSO",
+         "name": "Kusuriya no Hitorigoto-S2E03 [720p].mp4",
+         "size": 751165203
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1-tjSmrRQFSx1WpJcLweAFJC-ODgq4cvh",
+         "name": "Kusuriya no Hitorigoto-S2E04 [1080p].mp4",
+         "size": 1472493134
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1WYLdVlLdodQ3ytRLYlZN49RKtDp2PHEc",
+         "name": "Kusuriya no Hitorigoto-S2E04 [720p].mp4",
+         "size": 723260718
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Xs3ANIkVhG2JyfRUVUwuSRD33E2mfgXk",
+         "name": "Kusuriya no Hitorigoto-S2E05 [1080p].mp4",
+         "size": 1399359053
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1bu3I4TnMKdR_v8WOQnTC8I72-83rSXXt",
+         "name": "Kusuriya no Hitorigoto-S2E05 [720p].mp4",
+         "size": 721779052
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1xz4z9eXJNnyq293jelISB8uhI6HpFI1A",
+         "name": "Kusuriya no Hitorigoto-S2E05 [480p].mp4",
+         "size": 314178297
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1LEFePQDrpMm3jkZSGC25AIhyavyy50LC",
+         "name": "Kusuriya no Hitorigoto-S2E06 [1080p].mp4",
+         "size": 1302093632
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1e41vD08js-nMk8oTUV0IKh71Yf19XWJP",
+         "name": "Kusuriya no Hitorigoto-S2E06 [720p].mp4",
+         "size": 692450994
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1yJVULNy6i6MNemCriMj5SICi63m9kWBn",
+         "name": "Kusuriya no Hitorigoto-S2E07 [1080p].mp4",
+         "size": 1388938851
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1XFm-LzvCaK56IGY_7t8Ir3VJ_nQoHSV_",
+         "name": "Kusuriya no Hitorigoto-S2E07 [720p].mp4",
+         "size": 753706349
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1sZnM8nE3zXmC-rr3YSNDd6iwYvNQ5h9r",
+         "name": "Kusuriya no Hitorigoto-S2E08 [1080p].mp4",
+         "size": 1411363040
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dkRAyI3E9kpKU-fT81UlBJPFNep4G_Ib",
+         "name": "Kusuriya no Hitorigoto-S2E08 [720p].mp4",
+         "size": 699139340
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "12Uv5iG4K4_4kZseeiJLHsgC54PROx5zG",
+         "name": "Kusuriya no Hitorigoto-S2E09 [1080p].mp4",
+         "size": 1348950167
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1lXix3amkfNCCo0oSKTcD1RDcWZlHu5OL",
+         "name": "Kusuriya no Hitorigoto-S2E09 [720p].mp4",
+         "size": 750937107
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Xq2le0r7pf7V8G1oTiYABE_PHAkKq22D",
+         "name": "Kusuriya no Hitorigoto-S2E10 [1080p].mp4",
+         "size": 1365473695
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1EFy0dqw7-VqZDS2un9402pA1ejk4lUzS",
+         "name": "Kusuriya no Hitorigoto-S2E10 [720p].mp4",
+         "size": 665245433
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1UwurtaBaBtSnHjEssgnTvvrx7OpWNg6c",
+         "name": "Kusuriya no Hitorigoto-S2E10 [480p].mp4",
+         "size": 300836701
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1BaaUhHRg2VIHzYj6FPVKw7laKO2nohdn",
+         "name": "Kusuriya no Hitorigoto-S2E11 [1080p].mp4",
+         "size": 1339641174
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1PzxnRU6cxG085k2WqTlnyvmpLVRndbDy",
+         "name": "Kusuriya no Hitorigoto-S2E11 [720p].mp4",
+         "size": 643647709
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ezx42UK8MmixdvugI4BqE4e9LJlPdrPO",
+         "name": "Kusuriya no Hitorigoto-S2E12 [1080p].mp4",
+         "size": 1243768534
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1cJelgF2biBf-v5Ru7qM_WWYyXJs2J3vW",
+         "name": "Kusuriya no Hitorigoto-S2E12 [720p].mp4",
+         "size": 640601078
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1CEC4O6Iea0kkWRwBHKhYn6aPu_E6gepc",
+         "name": "Kusuriya no Hitorigoto-S2E13 [1080p].mp4",
+         "size": 1316026991
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1r7jpaCoSBKsPZXNBkqG6LPSsCdT8KdgV",
+         "name": "Kusuriya no Hitorigoto-S2E13 [720p].mp4",
+         "size": 647494495
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1kg5_RTjOMpshKykgajsM_4MH44ZbkpJh",
+         "name": "Kusuriya no Hitorigoto-S2E14 [1080p].mp4",
+         "size": 1357091647
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1HMs1PsrYG7V0KYdLXPOwxbOWF4F5qgdX",
+         "name": "Kusuriya no Hitorigoto-S2E14 [720p].mp4",
+         "size": 736736712
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1uVFG3QE6gCKZxzQiAqo91lQziiug-CTk",
+         "name": "Kusuriya no Hitorigoto-S2E15 [1080p].mp4",
+         "size": 1468788434
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1cYJZP4JFycntjGH7iZXFtXeYUG0AGP7p",
+         "name": "Kusuriya no Hitorigoto-S2E15 [720p].mp4",
+         "size": 675392036
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1MOnGXHE-9IjanYsoiRO5dOQNwnj0OWpx",
+         "name": "Kusuriya no Hitorigoto-S2E15 [480p].mp4",
+         "size": 343511677
+        }
+       ]
+      },
+      {
+       "number": 16,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1dVR6FGVzJI0s7b0Gc-TCplgQ-yO44Hvq",
+         "name": "Kusuriya no Hitorigoto-S2E16 [1080p].mp4",
+         "size": 1415439923
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Pbl-_EJfkHrUrUC3R3SRUGIR2D0rPGxg",
+         "name": "Kusuriya no Hitorigoto-S2E16 [720p].mp4",
+         "size": 660282438
+        }
+       ]
+      },
+      {
+       "number": 17,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1slGBU_3zGK3lsVHIJdljNB93k1lrwBjz",
+         "name": "Kusuriya no Hitorigoto-S2E17 [1080p].mp4",
+         "size": 1463924173
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1xglA3GShNozCJRWfMSvMM8HgPZatzVoh",
+         "name": "Kusuriya no Hitorigoto-S2E17 [720p].mp4",
+         "size": 749318772
+        }
+       ]
+      },
+      {
+       "number": 18,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1wv-cjmA3jICD3t4CDdxw-pGGN31f2Lbw",
+         "name": "Kusuriya no Hitorigoto-S2E18 [1080p].mp4",
+         "size": 1390002529
+        },
+        {
+         "quality": "720p",
+         "drive_id": "19qbfh8N5g7oyzQgbajS-qvkXFmEIGFv0",
+         "name": "Kusuriya no Hitorigoto-S2E18 [720p].mp4",
+         "size": 725426894
+        }
+       ]
+      },
+      {
+       "number": 19,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "135ecjGajodYBh83WhcbCUTsir9xgwySd",
+         "name": "Kusuriya no Hitorigoto-S2E19 [1080p].mp4",
+         "size": 1436066179
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1IGvkOo4G79nky6mU15WX-P3WqwZUUxl7",
+         "name": "Kusuriya no Hitorigoto-S2E19 [720p].mp4",
+         "size": 660740870
+        }
+       ]
+      },
+      {
+       "number": 20,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1eB566-X6vbyodj41c1S26nzsmO8KUfQC",
+         "name": "Kusuriya no Hitorigoto-S2E20 [1080p].mp4",
+         "size": 1342405913
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Kc0B-eW4OuXqpXfq3uJ8ufIiOHM0nNLr",
+         "name": "Kusuriya no Hitorigoto-S2E20 [720p].mp4",
+         "size": 682150586
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1SCcwQtJ3eEXFkA_2enRTZCTLPe31O1gu",
+         "name": "Kusuriya no Hitorigoto-S2E20 [480p].mp4",
+         "size": 297746009
+        }
+       ]
+      },
+      {
+       "number": 21,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1nzvOURXa_pM6C0Xqmewv--qjdU7PHgMw",
+         "name": "Kusuriya no Hitorigoto-S2E21 [1080p].mp4",
+         "size": 1275725648
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1nqQlamAGtNa5eYHuUnLzE3kqHhrTpePO",
+         "name": "Kusuriya no Hitorigoto-S2E21 [720p].mp4",
+         "size": 645745056
+        }
+       ]
+      },
+      {
+       "number": 22,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1IHk8m1Py7G6kwnh0gCkaEs9Um1WjiMpv",
+         "name": "Kusuriya no Hitorigoto-S2E22 [1080p].mp4",
+         "size": 1447032677
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1B71M3B_ztPq_kJWV1cSRRLmT--ifzrie",
+         "name": "Kusuriya no Hitorigoto-S2E22 [720p].mp4",
+         "size": 675836131
+        }
+       ]
+      },
+      {
+       "number": 23,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1tuByVbviFlmDuzWVj0jWUGxOYldRajd5",
+         "name": "Kusuriya no Hitorigoto-S2E23 [1080p].mp4",
+         "size": 1392183710
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1HVB7O1W5GA_GQF6y4W05KhSsUHPBem8r",
+         "name": "Kusuriya no Hitorigoto-S2E23 [720p].mp4",
+         "size": 721755435
+        }
+       ]
+      },
+      {
+       "number": 24,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1llJln7naEIUytbyctYJ2B0u7wgVmjsVf",
+         "name": "Kusuriya no Hitorigoto-S2E24 [1080p].mp4",
+         "size": 1425595699
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1_garP554UhI0nUXjnqv29YZL2ilqzdmB",
+         "name": "Kusuriya no Hitorigoto-S2E24 [720p].mp4",
+         "size": 688615432
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "جوكر جيم",
+   "alt": [
+    "Joker Game"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231f3a5f%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230b1220%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%99%A0%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EJOKER%20GAME%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%AC%D9%88%D9%83%D8%B1%20%D8%AC%D9%8A%D9%85%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1PILab4O85wejbwB7SP1qOZ224tNv9egh",
+         "name": "Joker Game-S1E01 [1080p].mkv",
+         "size": 1297080608
+        },
+        {
+         "quality": "720p",
+         "drive_id": "16nUcfVdWczJMaKsKPDpw7Fn-UFxy2EL4",
+         "name": "Joker Game-S1E01 [720p].mkv",
+         "size": 731100309
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "19uD7fOjQ0jcociThQjVWG4-ut_G7KiDN",
+         "name": "Joker Game-S1E02 [1080p].mkv",
+         "size": 1387392940
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1SK8WtV0n5GHFA2NWczyouZDA4bB5b7xU",
+         "name": "Joker Game-S1E02 [720p].mkv",
+         "size": 660395073
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Sol2AdlRatc7Svgn9zl9QJ2m7OJkhKII",
+         "name": "Joker Game-S1E03 [1080p].mkv",
+         "size": 1271754188
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Lh8LVDsXMrqkezCMu2E-0bH2FHdl42sp",
+         "name": "Joker Game-S1E03 [720p].mkv",
+         "size": 671545132
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "13JR5gl9NjPMzxE1TMow_ELHT1Klt0Y7o",
+         "name": "Joker Game-S1E04 [1080p].mkv",
+         "size": 1449440148
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1J5oxNZCC6I49YEuyqP3QU-17vKlefQ-G",
+         "name": "Joker Game-S1E04 [720p].mkv",
+         "size": 717056794
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1B_qKWsTrG-8vG-c4CnRgPdtrDtpJBs2s",
+         "name": "Joker Game-S1E05 [1080p].mkv",
+         "size": 1442321075
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1WYy6j4Bf4U9vH5lffq7TqBu3b6dvF808",
+         "name": "Joker Game-S1E05 [720p].mkv",
+         "size": 688899869
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1TcsJ7l1BLudh_4ILQxRmuIM0lwDxhGYV",
+         "name": "Joker Game-S1E05 [480p].mkv",
+         "size": 301256941
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Ra_dnHfxjZS_sXFt9h3BId6QoFmvA2DU",
+         "name": "Joker Game-S1E06 [1080p].mkv",
+         "size": 1279036805
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1r7K_f7D9RYPj6YKivjIf8j5iTZ5DI36d",
+         "name": "Joker Game-S1E06 [720p].mkv",
+         "size": 636835366
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1G333dYDbj54mR_pcyHRvw6ywT8CRdRmn",
+         "name": "Joker Game-S1E07 [1080p].mkv",
+         "size": 1264854988
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1E4pQHSo3bXApdzi176bHLmnkEbiM0cgs",
+         "name": "Joker Game-S1E07 [720p].mkv",
+         "size": 643098994
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "18nJdd4Tuhsl331Dnx7XHqBqum1wUQnbg",
+         "name": "Joker Game-S1E08 [1080p].mkv",
+         "size": 1352246630
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1RL9y-RJ3Er0bX2Bl9RkNM6XmhyvHGvBu",
+         "name": "Joker Game-S1E08 [720p].mkv",
+         "size": 712188597
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1QtdopQM3tIq_DWCkuClc4PAH64C3c9sW",
+         "name": "Joker Game-S1E09 [1080p].mkv",
+         "size": 1458502520
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1E1unUNrVWWnE_WUGzElqKUMncfr6XTRQ",
+         "name": "Joker Game-S1E09 [720p].mkv",
+         "size": 741930869
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1MJj8X8HQrs6A5Bi5LEJaSeubTRQE8kax",
+         "name": "Joker Game-S1E10 [1080p].mkv",
+         "size": 1364874925
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1gy3Jh1WAO4Z4nnVMhnYaE01nVQXy1qJo",
+         "name": "Joker Game-S1E10 [720p].mkv",
+         "size": 727496559
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1DPADnp_SA5-2CZV8dUZbRKczYSUTXCcN",
+         "name": "Joker Game-S1E10 [480p].mkv",
+         "size": 327651995
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1QSQgEbZiO1VuiVvF3sxTW5pRZ05I_5C0",
+         "name": "Joker Game-S1E11 [1080p].mkv",
+         "size": 1272246834
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1QkPX0nt5-dwrsOC5onZ23w_fI-xy63x0",
+         "name": "Joker Game-S1E11 [720p].mkv",
+         "size": 750385010
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1n8ubiPmquHmq7toiaFD3CAh7o1lQHL_c",
+         "name": "Joker Game-S1E12 [1080p].mkv",
+         "size": 1294786481
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1_esYm5q8WEL5h-9-qIFaotyaVU65qJAc",
+         "name": "Joker Game-S1E12 [720p].mkv",
+         "size": 689443463
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "جزيرة الكنز",
+   "alt": [
+    "Takarajima"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230f4d4a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23071a1c%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%9A%93%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3ETAKARAJIMA%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%86%D8%B2%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1h0q90h3HO9MhVyIZjYxiCsbg6jzABWCr",
+         "name": "Takarajima-S1E01 [720p].mp4",
+         "size": 697027927
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1kGuN_qG3J1b8ctRefjVX5jKH1ZX3YpEr",
+         "name": "Takarajima-S1E01 [480p].mp4",
+         "size": 343737458
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Y2XRDUJELNkH_lYytPGb0YCXTEgO0v7H",
+         "name": "Takarajima-S1E02 [720p].mp4",
+         "size": 708398029
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Q2zfosUlKJ6VG8zKQTkGGrTD9tiyQpTZ",
+         "name": "Takarajima-S1E02 [480p].mp4",
+         "size": 317029075
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1BdrgW4dtq9gMsOVqsLYjLlcMb9ZLnzj2",
+         "name": "Takarajima-S1E03 [720p].mp4",
+         "size": 685426480
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13BItj4eGZn7_ysvKSVzQbPmplfHyNPmD",
+         "name": "Takarajima-S1E03 [480p].mp4",
+         "size": 298082487
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ZChoLGduo4qHL2T4PU2nGpdQ2XyDGAYh",
+         "name": "Takarajima-S1E04 [720p].mp4",
+         "size": 684117867
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1j3j9FH3HlzSiph1GPr-6HmJhmhLecrFi",
+         "name": "Takarajima-S1E04 [480p].mp4",
+         "size": 329498837
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1WZ51Zrp-2arWD8k_tsyF82njddX3OZNL",
+         "name": "Takarajima-S1E05 [720p].mp4",
+         "size": 736404028
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1fUGa8AQzDwGzrhclyDAQE8hmtpi6AWWR",
+         "name": "Takarajima-S1E05 [480p].mp4",
+         "size": 339385579
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1hNpUvCP6cwFBDc1m-r9sVYKpdZE31QHa",
+         "name": "Takarajima-S1E06 [720p].mp4",
+         "size": 709206621
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1OSu_UscUtgQZrFj2D0pBomwLGGZSeUHl",
+         "name": "Takarajima-S1E06 [480p].mp4",
+         "size": 296351014
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1TxNGR8V60ovKMqHDAkC3q1Twy0JX_Xdl",
+         "name": "Takarajima-S1E07 [720p].mp4",
+         "size": 709764606
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Yhmz2FHG0jmbkmoUgYWMxIgcMNUxPNfb",
+         "name": "Takarajima-S1E07 [480p].mp4",
+         "size": 336091528
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "172PN_BosTTtmOGkoLYDpV5Gs1iZIAwv1",
+         "name": "Takarajima-S1E08 [720p].mp4",
+         "size": 710294661
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1u4YeTbibPmTEZak9wmB4kt_NYwnkKyIW",
+         "name": "Takarajima-S1E08 [480p].mp4",
+         "size": 334576809
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ene-YZngDx-sQKzjAVGsDUvp4wcaJCBL",
+         "name": "Takarajima-S1E09 [720p].mp4",
+         "size": 648283764
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1VwMM1N-1WvcqMpzuKmwqgFPrVhhnQ2kb",
+         "name": "Takarajima-S1E09 [480p].mp4",
+         "size": 332122532
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1zON08F24FdMj66damyKO6KfLZXYSP8uD",
+         "name": "Takarajima-S1E10 [720p].mp4",
+         "size": 705771683
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1V8LctIvrm-IDuF39PopEIWOufLFCLhMa",
+         "name": "Takarajima-S1E10 [480p].mp4",
+         "size": 310243822
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1DNBvMdMiTj-juREwksZtjMCjKbMnULMi",
+         "name": "Takarajima-S1E11 [720p].mp4",
+         "size": 751561081
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1zUCDO2ZpEWIB76uZMPYYj3kuhmh7Aubo",
+         "name": "Takarajima-S1E11 [480p].mp4",
+         "size": 345936767
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1OtCelWPr8qXd3yooGvfSQSJZWYG4eQs4",
+         "name": "Takarajima-S1E12 [720p].mp4",
+         "size": 703585238
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1WHQg1_RlaG0DctcgXgSSrVzBuAyFODRU",
+         "name": "Takarajima-S1E12 [480p].mp4",
+         "size": 328432825
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1YSzTLKbWlSpTkz6uLoa1yq7W7UIDHHJ4",
+         "name": "Takarajima-S1E13 [720p].mp4",
+         "size": 719092789
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Qmqd06D06l71nuNsrGwJGiW8diIQjB71",
+         "name": "Takarajima-S1E13 [480p].mp4",
+         "size": 339588893
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1pnM8GQUbV56YoOH-3A9l7jiUdmREmjxu",
+         "name": "Takarajima-S1E14 [720p].mp4",
+         "size": 700694884
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1vvQG8IFD2L72IXxiEHtuAqHjbRur6NJc",
+         "name": "Takarajima-S1E14 [480p].mp4",
+         "size": 312809622
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ohgKvavPSpv9rVDPH5K2TXc238TkYJ6L",
+         "name": "Takarajima-S1E15 [720p].mp4",
+         "size": 748763963
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1ir0o_DiHB9yvoVtNv_2RdOXzpWx2RO5g",
+         "name": "Takarajima-S1E15 [480p].mp4",
+         "size": 322112208
+        }
+       ]
+      },
+      {
+       "number": 16,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1gp7FV0vdP_zQkl5raxkI1mt24Hr74-75",
+         "name": "Takarajima-S1E16 [720p].mp4",
+         "size": 754575547
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Dr_6_MCuyKbBAl3E2loqXCeiMj6O2bwh",
+         "name": "Takarajima-S1E16 [480p].mp4",
+         "size": 350834077
+        }
+       ]
+      },
+      {
+       "number": 17,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1CfBrVFaw4zc6ylWwZqI28dibsoBihPiq",
+         "name": "Takarajima-S1E17 [720p].mp4",
+         "size": 689712641
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13GlW4o-uSqDMA35DYhh9elYpVGbpSc0C",
+         "name": "Takarajima-S1E17 [480p].mp4",
+         "size": 326396791
+        }
+       ]
+      },
+      {
+       "number": 18,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1QJbkFvaBmDHF0rDzmQm9Eki8-PdB8G18",
+         "name": "Takarajima-S1E18 [720p].mp4",
+         "size": 737286030
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1aYnSsdoaDNRtbgLYPF7NEQN2Cx_LqDy0",
+         "name": "Takarajima-S1E18 [480p].mp4",
+         "size": 309111142
+        }
+       ]
+      },
+      {
+       "number": 19,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "14BWOAJ22yNDbexV55GheF9H7HJwpD-FI",
+         "name": "Takarajima-S1E19 [720p].mp4",
+         "size": 695710505
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1ev-aN4msg3z7cDsGJFlQdMFoUUX9SunJ",
+         "name": "Takarajima-S1E19 [480p].mp4",
+         "size": 344647765
+        }
+       ]
+      },
+      {
+       "number": 20,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1LVfCNNNHRcAvd5_saO1ZMNXLOU-wyN1t",
+         "name": "Takarajima-S1E20 [720p].mp4",
+         "size": 636160622
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1L1W130x0XRaZgJI3LQYTIMYmDTBMFETP",
+         "name": "Takarajima-S1E20 [480p].mp4",
+         "size": 321406835
+        }
+       ]
+      },
+      {
+       "number": 21,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "15fKHvXeYT5_WCXpfM1ffks8R1Wq_Fgnk",
+         "name": "Takarajima-S1E21 [720p].mp4",
+         "size": 737974986
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13PtRjbABpqfTVJzkQNPZYdyW2LQSwbVY",
+         "name": "Takarajima-S1E21 [480p].mp4",
+         "size": 317253812
+        }
+       ]
+      },
+      {
+       "number": 22,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "19AXf9ZNUKBjWrV6PruF7F3K01zoFH2PZ",
+         "name": "Takarajima-S1E22 [720p].mp4",
+         "size": 659359717
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1mPiXLz040xMHAO-GkDYuFR2tYeB7hjs1",
+         "name": "Takarajima-S1E22 [480p].mp4",
+         "size": 322906944
+        }
+       ]
+      },
+      {
+       "number": 23,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1MfpVSGMDajtwljntktaYW-F3u-_CEobL",
+         "name": "Takarajima-S1E23 [720p].mp4",
+         "size": 731227756
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1qOIzOTFahntu4J5ViRhy6uDepp230U0n",
+         "name": "Takarajima-S1E23 [480p].mp4",
+         "size": 343935121
+        }
+       ]
+      },
+      {
+       "number": 24,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ydDgwoWxwrA-B4eXSkSEtMFb1qUlD7vK",
+         "name": "Takarajima-S1E24 [720p].mp4",
+         "size": 638312126
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1ujXL75oN6xZJtiihpRtz3hrQ7xTWGFa6",
+         "name": "Takarajima-S1E24 [480p].mp4",
+         "size": 333339621
+        }
+       ]
+      },
+      {
+       "number": 25,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1SAYSga3Aj40qjUXeDtweaiiyEoKVXKJ1",
+         "name": "Takarajima-S1E25 [720p].mp4",
+         "size": 731948892
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1vj1JcdhnazEINHjFI7-PtFqeOk5yVwSM",
+         "name": "Takarajima-S1E25 [480p].mp4",
+         "size": 317367565
+        }
+       ]
+      },
+      {
+       "number": 26,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1xnEdr8hRk4l0qWeeXB1i4TXGjngerdSs",
+         "name": "Takarajima-S1E26 [720p].mp4",
+         "size": 638262856
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1sLB8okIB3MAKw0MKNk8qqa-BUWwq6SaS",
+         "name": "Takarajima-S1E26 [480p].mp4",
+         "size": 350493516
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ماستر كيتون",
+   "alt": [
+    "Master Keaton"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235a3b1e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23171009%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%8C%98%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EMASTER%20KEATON%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D9%85%D8%A7%D8%B3%D8%AA%D8%B1%20%D9%83%D9%8A%D8%AA%D9%88%D9%86%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1mnu5uC21P11vRMZ1iNbojmtvNOWKn-5E",
+         "name": "Master Keaton-S1E01 [1080p].mp4",
+         "size": 1337808992
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1OVAvXVjMpZnMfjq68wTq3ekO4m6WoFfi",
+         "name": "Master Keaton-S1E01 [720p].mp4",
+         "size": 652769813
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1fUzfsmUynl34wRxoPYxlmPlMPsAviuB_",
+         "name": "Master Keaton-S1E02 [1080p].mp4",
+         "size": 1420920509
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1JVPimkl1p3qsF6CFp0iMnjhO03q_6wwr",
+         "name": "Master Keaton-S1E02 [720p].mp4",
+         "size": 733781679
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ak4RtUQZGBgMxdkZDLMgcpzp2bZ6JSgA",
+         "name": "Master Keaton-S1E03 [1080p].mp4",
+         "size": 1435080492
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1gQwX37svFSiL3cqMnwgVPQc7Q69C6EH1",
+         "name": "Master Keaton-S1E03 [720p].mp4",
+         "size": 740277134
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1lfBvGjmPGPRRTpKRteeLAl5B_JqK3vP8",
+         "name": "Master Keaton-S1E04 [1080p].mp4",
+         "size": 1383119364
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1e5a5vpFnxRODFiE0ZnRl_GGgCk_X6GlS",
+         "name": "Master Keaton-S1E04 [720p].mp4",
+         "size": 700896759
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1k7b7j79hU0MIRhObgr5PRd5FpnC2Rdcq",
+         "name": "Master Keaton-S1E05 [1080p].mp4",
+         "size": 1437695671
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dZet9We7YKEtjDn0-wWdbm_BDF-vM92k",
+         "name": "Master Keaton-S1E05 [720p].mp4",
+         "size": 644283089
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1khXpCaTxETL8EnBwun0bnMMXFCkgNsVN",
+         "name": "Master Keaton-S1E05 [480p].mp4",
+         "size": 309184732
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Gv6niffYJnlw3Q_gMjixdxp4nxrRMXhP",
+         "name": "Master Keaton-S1E06 [1080p].mp4",
+         "size": 1461374754
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1IYzYc9IECEyCNrXpg56ac8qYIIe3kzwh",
+         "name": "Master Keaton-S1E06 [720p].mp4",
+         "size": 674008908
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1VAlurY4ZGvsTMrOaVnKygHidX-VdJkZt",
+         "name": "Master Keaton-S1E07 [1080p].mp4",
+         "size": 1326110598
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1TGL6oBBYgTakI8O9phSWR0GsXx4l9xIi",
+         "name": "Master Keaton-S1E07 [720p].mp4",
+         "size": 720842815
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "145OyUsIaUvDzZNqCUV0hmk53yF4dk_ml",
+         "name": "Master Keaton-S1E08 [1080p].mp4",
+         "size": 1468552697
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1bJZBpMLMEijUfD_5BG7NKs8lqJs-gdUr",
+         "name": "Master Keaton-S1E08 [720p].mp4",
+         "size": 730646491
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "133gHbGQcPp_HoSK1lYzphsSEBWd_xCaj",
+         "name": "Master Keaton-S1E09 [1080p].mp4",
+         "size": 1292116886
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1j170b8WSU3xiKdrKNCEiOMY9KZn8nuL_",
+         "name": "Master Keaton-S1E09 [720p].mp4",
+         "size": 681469705
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1tmpEFHprz2lTTjNJlUA3-u7_yW5M9GqI",
+         "name": "Master Keaton-S1E10 [1080p].mp4",
+         "size": 1418162361
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1rBOJvpT5p9ttl4absNF18nhQf348sLyA",
+         "name": "Master Keaton-S1E10 [720p].mp4",
+         "size": 669418407
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1EZorz4iyptuzmXxJNYRuhXQrZh4oJtNZ",
+         "name": "Master Keaton-S1E10 [480p].mp4",
+         "size": 318639357
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1yjGI_1yF0vh3leVBT3uV3tyufT9IDOwV",
+         "name": "Master Keaton-S1E11 [1080p].mp4",
+         "size": 1283547741
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1IbvqSibgO8IhqIgT2mHUGTAD7ga8XUR3",
+         "name": "Master Keaton-S1E11 [720p].mp4",
+         "size": 670842415
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1vtFHiOHHDT2DkNcsEn67nGjBUTp57YvD",
+         "name": "Master Keaton-S1E12 [1080p].mp4",
+         "size": 1431593365
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1DHAqtw-jzb9uwN0cGfMg00JxzCEKog-3",
+         "name": "Master Keaton-S1E12 [720p].mp4",
+         "size": 710341518
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1wqLsg6-VlwtHmyqR_scRClJ1xhT6kfzg",
+         "name": "Master Keaton-S1E13 [1080p].mp4",
+         "size": 1392951993
+        },
+        {
+         "quality": "720p",
+         "drive_id": "10DFopLhjvp1Pu1oroMAFydI66ES_zB2N",
+         "name": "Master Keaton-S1E13 [720p].mp4",
+         "size": 695307483
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "12qLNsOzlfe0bEFppL6E2zXiTJpRolJNX",
+         "name": "Master Keaton-S1E14 [1080p].mp4",
+         "size": 1315852582
+        },
+        {
+         "quality": "720p",
+         "drive_id": "13MNwAC9N_uz-pYZ_rdGkdd50ALnCqBCc",
+         "name": "Master Keaton-S1E14 [720p].mp4",
+         "size": 652632754
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1BSDxF9Wq5FFjfxxZ69hc9UCBm2HWSgM0",
+         "name": "Master Keaton-S1E15 [1080p].mp4",
+         "size": 1280264966
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1rCCwHPsizEnRkK8WykJIa8EnOpYOK1AQ",
+         "name": "Master Keaton-S1E15 [720p].mp4",
+         "size": 734774423
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1b6EHw_DkPL6J-ZL-2WKpEYNY2riRx4Ze",
+         "name": "Master Keaton-S1E15 [480p].mp4",
+         "size": 309559376
+        }
+       ]
+      },
+      {
+       "number": 16,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1yLj9POGvjtiwbSN0CCA5q0XYur_4YyZG",
+         "name": "Master Keaton-S1E16 [1080p].mp4",
+         "size": 1363603352
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1lRBXHHGyFd9AQ5DmA9XAEjMFJXlS8U9i",
+         "name": "Master Keaton-S1E16 [720p].mp4",
+         "size": 691058436
+        }
+       ]
+      },
+      {
+       "number": 17,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "13v762soaN1r4SvcopS2nZ9nFdXl2Cy-g",
+         "name": "Master Keaton-S1E17 [1080p].mp4",
+         "size": 1459611304
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1XJN-5-pVz9liinXZQnW_wfgiz3ReZ-CP",
+         "name": "Master Keaton-S1E17 [720p].mp4",
+         "size": 652653678
+        }
+       ]
+      },
+      {
+       "number": 18,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1II-KbPqi2tPKkX8u5v2SDh_7GUVuM7tJ",
+         "name": "Master Keaton-S1E18 [1080p].mp4",
+         "size": 1288386109
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1hYf1UOaqQMb9RVN-kuvr2SN06E1tFiCw",
+         "name": "Master Keaton-S1E18 [720p].mp4",
+         "size": 712006294
+        }
+       ]
+      },
+      {
+       "number": 19,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1c4NvzeouWnMfyZOgG3x16XlzMvp67L6q",
+         "name": "Master Keaton-S1E19 [1080p].mp4",
+         "size": 1437351757
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1yUxuGmym6i3QRyoJAjkFEulWtfCD2MxH",
+         "name": "Master Keaton-S1E19 [720p].mp4",
+         "size": 701462076
+        }
+       ]
+      },
+      {
+       "number": 20,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1jIr20JcSteN3jk2BNgZEUPP8SEh1Ewvc",
+         "name": "Master Keaton-S1E20 [1080p].mp4",
+         "size": 1283311209
+        },
+        {
+         "quality": "720p",
+         "drive_id": "16FtqVFQG77ofIcW9M99GsDal6AyPWyAw",
+         "name": "Master Keaton-S1E20 [720p].mp4",
+         "size": 744608590
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13Um2DE4LNEbiUrYSENYk232UKRlB11ro",
+         "name": "Master Keaton-S1E20 [480p].mp4",
+         "size": 313391472
+        }
+       ]
+      },
+      {
+       "number": 21,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1FD3n4qfIZHPXs7hqvPzo24L7COk1UzsF",
+         "name": "Master Keaton-S1E21 [1080p].mp4",
+         "size": 1473653775
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dzeWgbGwEr4i5QZd7EKtb9BP-vB58pHM",
+         "name": "Master Keaton-S1E21 [720p].mp4",
+         "size": 685598384
+        }
+       ]
+      },
+      {
+       "number": 22,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "16JrLM3UtdpGEUGUvAT9JZXd1x-gzkAQX",
+         "name": "Master Keaton-S1E22 [1080p].mp4",
+         "size": 1358097672
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1tKy6Hu252biGLrtdYDmHSShHDuWpp8uh",
+         "name": "Master Keaton-S1E22 [720p].mp4",
+         "size": 703005038
+        }
+       ]
+      },
+      {
+       "number": 23,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1BA1h6Sb7aFbFuF4b0lZzqslNtm2s0qjU",
+         "name": "Master Keaton-S1E23 [1080p].mp4",
+         "size": 1411254927
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Rf-qczY3gYiKyfGWSmQZpvDwSWmHr9BB",
+         "name": "Master Keaton-S1E23 [720p].mp4",
+         "size": 756754473
+        }
+       ]
+      },
+      {
+       "number": 24,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1cL7uPGwDjKW9sgxAqHQSQIchPNhZmysh",
+         "name": "Master Keaton-S1E24 [1080p].mp4",
+         "size": 1453742718
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1TKrpSae_dveJGZYnsAdJ0w0hd9xp8suP",
+         "name": "Master Keaton-S1E24 [720p].mp4",
+         "size": 692476853
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "الموسم الثاني",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1sReiPhSAl-uotH1a14VA_hSnUjILTzec",
+         "name": "Master Keaton-S2E01 [720p].mp4",
+         "size": 740750807
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1vzJzGunulnGSXWJ0L3aDNXGnl2IeUzEa",
+         "name": "Master Keaton-S2E01 [480p].mp4",
+         "size": 316825399
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1x-PvpfFiUxMiLgyMR0vx4O0MDrruZqGc",
+         "name": "Master Keaton-S2E02 [720p].mp4",
+         "size": 686048939
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13tLlUB5Gh2dylpCnixJMLxnYhEcckSiO",
+         "name": "Master Keaton-S2E02 [480p].mp4",
+         "size": 303789005
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1p9WxSVIAmueQnj9T5qtv8h_v_fHuXLpz",
+         "name": "Master Keaton-S2E03 [720p].mp4",
+         "size": 658801841
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Z5VudoidSmEJortfEblwd67eKGw7k3ux",
+         "name": "Master Keaton-S2E03 [480p].mp4",
+         "size": 307638377
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1dXuzeT2KiLLWnxvSRbF3seIm6RTwtz3N",
+         "name": "Master Keaton-S2E04 [720p].mp4",
+         "size": 707149580
+        },
+        {
+         "quality": "480p",
+         "drive_id": "14aXr3g9yx16Qs6jqspeJuEbF5qm-KjU0",
+         "name": "Master Keaton-S2E04 [480p].mp4",
+         "size": 308188528
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1s-t5w8hfmOsrCnwPCkR0WkBUs0vz0E2T",
+         "name": "Master Keaton-S2E05 [720p].mp4",
+         "size": 750562875
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1E_1ZgWCpGubsDV1UWKatA5CyALr6FX59",
+         "name": "Master Keaton-S2E05 [480p].mp4",
+         "size": 319077790
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1xNyrMmYjktt6_WINX1nh-0AJU8SAu3pb",
+         "name": "Master Keaton-S2E06 [720p].mp4",
+         "size": 699491045
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1RsnQ1lMhKEmhVSZvrsQASxK71c5J3f3a",
+         "name": "Master Keaton-S2E06 [480p].mp4",
+         "size": 322700686
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1XZ6XnCH6uek_8Gh78B6ZBHdG3MJjAopa",
+         "name": "Master Keaton-S2E07 [720p].mp4",
+         "size": 659737512
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1e-CRJGpT1dAfjmTJeuGdOTvfdJSe77Rk",
+         "name": "Master Keaton-S2E07 [480p].mp4",
+         "size": 330491821
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Wcrh_vHEVc5jPfpJEc2flDzmZGgoQTx5",
+         "name": "Master Keaton-S2E08 [720p].mp4",
+         "size": 750269277
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1bbI2zCklFkwUKMsdWt7OWv1bHB2xSSM7",
+         "name": "Master Keaton-S2E08 [480p].mp4",
+         "size": 350835077
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1VFhvhyH2h8YmTQ_Rpo2qGJ8D9KVNc1BA",
+         "name": "Master Keaton-S2E09 [720p].mp4",
+         "size": 730697100
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1qo4T0RCpsMGr9nvCTMkz2j2uFojIR-19",
+         "name": "Master Keaton-S2E09 [480p].mp4",
+         "size": 349907424
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1GwadA_G_R90xdkpwoy6zQdnyxKdcQwAU",
+         "name": "Master Keaton-S2E10 [720p].mp4",
+         "size": 739576722
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1VlNYAYT8Eem-Jh7nnwNu8Tquh4IfrWSB",
+         "name": "Master Keaton-S2E10 [480p].mp4",
+         "size": 350063993
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1DY5eL80gXEHRvHyLOzhW9IVfr5O0yv-2",
+         "name": "Master Keaton-S2E11 [720p].mp4",
+         "size": 724890006
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1AcKEikciVnPoE_HeCtkQssw2IjE583FO",
+         "name": "Master Keaton-S2E11 [480p].mp4",
+         "size": 296347501
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ifkEhP_Cbz_KUO5okxkfNBSivZKpnJHp",
+         "name": "Master Keaton-S2E12 [720p].mp4",
+         "size": 695648465
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1PDQS01KXXw9uozxo9mfmHdzXXV7oK-z6",
+         "name": "Master Keaton-S2E12 [480p].mp4",
+         "size": 338249567
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Ags11FwFiM588yR1BwEB6KDOneUHV-E5",
+         "name": "Master Keaton-S2E13 [720p].mp4",
+         "size": 743000586
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13xG1arRQkGgsZkuYak7qaXvXtIaBlrtv",
+         "name": "Master Keaton-S2E13 [480p].mp4",
+         "size": 329873273
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1IdHXmWydPIyefTaHowMCB4CqYtlsAjsJ",
+         "name": "Master Keaton-S2E14 [720p].mp4",
+         "size": 702927487
+        },
+        {
+         "quality": "480p",
+         "drive_id": "12jegwn8scFwYSwo2p9KXI8GuIUqgWscy",
+         "name": "Master Keaton-S2E14 [480p].mp4",
+         "size": 302960563
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1yVxhmLUNBbeeRNG4Fgw1jTEWxVSGyOmK",
+         "name": "Master Keaton-S2E15 [720p].mp4",
+         "size": 725687551
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1HRFv2uQKTToOe6qEqvenOH71-Q0nIpdd",
+         "name": "Master Keaton-S2E15 [480p].mp4",
+         "size": 337411790
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "مو داو زو شي",
+   "alt": [
+    "Mo Dao Zu Shi"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232b2a6b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d0d1f%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E7%AC%9B%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EMO%20DAO%20ZU%20SHI%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D9%85%D9%88%20%D8%AF%D8%A7%D9%88%20%D8%B2%D9%88%20%D8%B4%D9%8A%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Fs3di0s5iw7L0STIavqcIAM6zFzFpZGD",
+         "name": "Mo Dao Zu Shi-S1E01 [1080p].mp4",
+         "size": 1372230236
+        },
+        {
+         "quality": "720p",
+         "drive_id": "17LnHegAgUFa6F7-yFO0nOn7P-MhlzYfS",
+         "name": "Mo Dao Zu Shi-S1E01 [720p].mp4",
+         "size": 710606282
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1SDCTyUzniDOqG6pSh5HOXk9yyk8-_aOT",
+         "name": "Mo Dao Zu Shi-S1E02 [1080p].mp4",
+         "size": 1250770400
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1DmqfThq6VnwoNbWSX45NzDjUMlkdeOsy",
+         "name": "Mo Dao Zu Shi-S1E02 [720p].mp4",
+         "size": 717739000
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ElJWDyzqMhNlAr2ABnCKsoW9Sx6cWUdc",
+         "name": "Mo Dao Zu Shi-S1E03 [1080p].mp4",
+         "size": 1417711943
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1g7ZIfd6CZpXsl2B8XLC_bgcVsz-IWQNp",
+         "name": "Mo Dao Zu Shi-S1E03 [720p].mp4",
+         "size": 685736467
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bla8aZF7CnAPMgMvcS8KN-p5Jty9mYV2",
+         "name": "Mo Dao Zu Shi-S1E04 [1080p].mp4",
+         "size": 1282173916
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1rNoAZ_JrsvF1RUPc63555KbiQrKcxBzu",
+         "name": "Mo Dao Zu Shi-S1E04 [720p].mp4",
+         "size": 645212262
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1pB62dI2LWF85Dn1i8pngId_-lBFsOB1t",
+         "name": "Mo Dao Zu Shi-S1E05 [1080p].mp4",
+         "size": 1447405786
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1SOPR1tUjmw85APiFS1DtjjpyJE_D41Gp",
+         "name": "Mo Dao Zu Shi-S1E05 [720p].mp4",
+         "size": 706704893
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Xl2Lt0cIDRGSD7x6KBX843DufXYa5kMI",
+         "name": "Mo Dao Zu Shi-S1E05 [480p].mp4",
+         "size": 335206795
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1naQMawY2Fft0aCgKc0pCJOslnSBLL0MP",
+         "name": "Mo Dao Zu Shi-S1E06 [1080p].mp4",
+         "size": 1336120504
+        },
+        {
+         "quality": "720p",
+         "drive_id": "16nTgscvZYNX7OTdiHl8Dfnc7HBelVkAG",
+         "name": "Mo Dao Zu Shi-S1E06 [720p].mp4",
+         "size": 658041314
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1mzvoasWIm5atEPKEqL0va-LRW7vaMC-P",
+         "name": "Mo Dao Zu Shi-S1E07 [1080p].mp4",
+         "size": 1349278287
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Xrz61KyWp4XTlTTxnQZOeamTlOJjdeft",
+         "name": "Mo Dao Zu Shi-S1E07 [720p].mp4",
+         "size": 739972962
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1BKdIJnDudpYOdzMivWRHxeV4uF2R-nbK",
+         "name": "Mo Dao Zu Shi-S1E08 [1080p].mp4",
+         "size": 1424804726
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1fo6KZMq4Ea2vN6Oe5F7FZH2j1qPs3sLi",
+         "name": "Mo Dao Zu Shi-S1E08 [720p].mp4",
+         "size": 676738088
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1G3G0hdyoJLWyjOE8nG2JKSlgto0j7_7t",
+         "name": "Mo Dao Zu Shi-S1E09 [1080p].mp4",
+         "size": 1400946956
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1O29PDX6Sf0WQpUtiOqUtSP7HEZzqKzus",
+         "name": "Mo Dao Zu Shi-S1E09 [720p].mp4",
+         "size": 696043143
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1y6Y7W1ZzoMRsWVfgCPMzXEzw6tvE2dGD",
+         "name": "Mo Dao Zu Shi-S1E10 [1080p].mp4",
+         "size": 1316695209
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1ikEmR71fUajqpZSUtY6GZfNIPaUOCSlG",
+         "name": "Mo Dao Zu Shi-S1E10 [720p].mp4",
+         "size": 688383901
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1EviuzT5ASelubVmQ3Q0_mtlVbHEmv-Ys",
+         "name": "Mo Dao Zu Shi-S1E10 [480p].mp4",
+         "size": 328894389
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1TgDLx4LameSFNl1sPaBc6QgXBZrvBulQ",
+         "name": "Mo Dao Zu Shi-S1E11 [1080p].mp4",
+         "size": 1289379427
+        },
+        {
+         "quality": "720p",
+         "drive_id": "13m7H3spbdNgPx2y5lRor5G6O9RWXyk2J",
+         "name": "Mo Dao Zu Shi-S1E11 [720p].mp4",
+         "size": 721070731
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "18F-LaRDFDcAXbdyFunPBRVTrP4c72_mY",
+         "name": "Mo Dao Zu Shi-S1E12 [1080p].mp4",
+         "size": 1373502065
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1tXle2hH1e68agQyD2nyFczb6-WCt_Wdp",
+         "name": "Mo Dao Zu Shi-S1E12 [720p].mp4",
+         "size": 681469943
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "12pYE88DpaGQSx1vq10pZ5TexkCCjen2W",
+         "name": "Mo Dao Zu Shi-S1E13 [1080p].mp4",
+         "size": 1466058892
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1VmrfPMRYmaF4cz14Ib-DsoEBWn_I2IZ9",
+         "name": "Mo Dao Zu Shi-S1E13 [720p].mp4",
+         "size": 640782115
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1WDAt48JH8H-sgkurzJvvL4hSwZAkFa8a",
+         "name": "Mo Dao Zu Shi-S1E14 [1080p].mp4",
+         "size": 1420229689
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1KH8f9Z7atvONITsn-Hsea-P7Nks_DpAc",
+         "name": "Mo Dao Zu Shi-S1E14 [720p].mp4",
+         "size": 679845050
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1htygroi2q264p2JMVZNyABfT6xLh1KMk",
+         "name": "Mo Dao Zu Shi-S1E15 [1080p].mp4",
+         "size": 1401189341
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dizQWbjXrNNxG--HY0pxM7RxSMAXGktN",
+         "name": "Mo Dao Zu Shi-S1E15 [720p].mp4",
+         "size": 647616173
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1dfSHgo7rsRd1hkj0FNioER7bfXgzDfyz",
+         "name": "Mo Dao Zu Shi-S1E15 [480p].mp4",
+         "size": 346729416
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "الموسم الثاني",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "17Onr9PdQ98H9khd7JVGiXuB4HTMicUwB",
+         "name": "Mo Dao Zu Shi-S2E01 [1080p].mp4",
+         "size": 1348221347
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1whxuJjtZeg-OrvCDTUrqN5gqihgCMq7l",
+         "name": "Mo Dao Zu Shi-S2E01 [720p].mp4",
+         "size": 663991843
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1Yp3Sf012vjfN0YUC-o41QfGSFS33azk7",
+         "name": "Mo Dao Zu Shi-S2E02 [1080p].mp4",
+         "size": 1463004030
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1kYTCKStFxg2VYrGZXlne1g8eZQzUzphI",
+         "name": "Mo Dao Zu Shi-S2E02 [720p].mp4",
+         "size": 658262565
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1-bxKKrYJrEFjqCngfY9pLnQxq28VJm2F",
+         "name": "Mo Dao Zu Shi-S2E03 [1080p].mp4",
+         "size": 1450447529
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1NvXM4Wsogn2vwfZQL2O246W3BZRQ2B_y",
+         "name": "Mo Dao Zu Shi-S2E03 [720p].mp4",
+         "size": 715668888
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ChbvMz_4aioMCExNqScl_cFvVgIZIU4q",
+         "name": "Mo Dao Zu Shi-S2E04 [1080p].mp4",
+         "size": 1344033904
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1JZbozs6sxtDrb67OoxHW6ly4jgfKzGYf",
+         "name": "Mo Dao Zu Shi-S2E04 [720p].mp4",
+         "size": 733052608
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1fJwFfFATwcIhKv3Hy4L6f5a_v2XT6Rym",
+         "name": "Mo Dao Zu Shi-S2E05 [1080p].mp4",
+         "size": 1436643766
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1yqQMseg4ZYrvZMIHNtJ8mYlkTcswkKgd",
+         "name": "Mo Dao Zu Shi-S2E05 [720p].mp4",
+         "size": 667892932
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1btPUjLd_5vMqZ6TuZw0k2CC-809CHBJa",
+         "name": "Mo Dao Zu Shi-S2E05 [480p].mp4",
+         "size": 300993649
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1b4DuA-oo_5xETKHsOt2EkJd2jZ6KNN8T",
+         "name": "Mo Dao Zu Shi-S2E06 [1080p].mp4",
+         "size": 1462767146
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1MtzgtaD7orbUDykBAUpVbyCK1pJH7pu6",
+         "name": "Mo Dao Zu Shi-S2E06 [720p].mp4",
+         "size": 696890526
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1WPZethXQ6T4o6jUeQWeBlBsTvJGB_BMv",
+         "name": "Mo Dao Zu Shi-S2E07 [1080p].mp4",
+         "size": 1468485447
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1zhAoeZsE0bgVXTgWuIKKeYSlvztD4ZfM",
+         "name": "Mo Dao Zu Shi-S2E07 [720p].mp4",
+         "size": 688509887
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1qhtZb2PFKITVQ_3UjOFKhxr8U1VQ9D-l",
+         "name": "Mo Dao Zu Shi-S2E08 [1080p].mp4",
+         "size": 1439190098
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1ZUwJ3qrDh7lXWriG54BIwko3KjX7O677",
+         "name": "Mo Dao Zu Shi-S2E08 [720p].mp4",
+         "size": 721869843
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "الموسم الثالث",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1D9iT52Q9OcdEkhauov8waNtH9ZfGLwmz",
+         "name": "Mo Dao Zu Shi-S3E01 [1080p].mp4",
+         "size": 1347057056
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1dSMt_GH6r6DUZjHKQIDFtPqC330lHMva",
+         "name": "Mo Dao Zu Shi-S3E01 [720p].mp4",
+         "size": 689301115
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1sfcQyLoYUYHAfcxdRlSba8yPjmUN1IiQ",
+         "name": "Mo Dao Zu Shi-S3E02 [1080p].mp4",
+         "size": 1312956746
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1UUtj_UQ-9Be6qCOZC1-xQW0hcN4rtUpk",
+         "name": "Mo Dao Zu Shi-S3E02 [720p].mp4",
+         "size": 637563756
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1oIvTNclzfAqiKzj7DmJp-91iFWUINGnp",
+         "name": "Mo Dao Zu Shi-S3E03 [1080p].mp4",
+         "size": 1290941566
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1TMg1AyVLqI7RZSCb0Obd9orrZs_MTZ7m",
+         "name": "Mo Dao Zu Shi-S3E03 [720p].mp4",
+         "size": 752242794
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1L5aYyY8BtQRNZgjHNxpBOBqs2rpQYx4i",
+         "name": "Mo Dao Zu Shi-S3E04 [1080p].mp4",
+         "size": 1335045222
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1RaB0GqxrXRPJH437YNuGlk5BusTiVCg9",
+         "name": "Mo Dao Zu Shi-S3E04 [720p].mp4",
+         "size": 716263958
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1rEY4E4Dkqp4enIbgtj9MQ45L0KY8ZuKL",
+         "name": "Mo Dao Zu Shi-S3E05 [1080p].mp4",
+         "size": 1484433825
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1tZRocZaVlwWzsoQ8Bo3D6n6jbheNoZ8h",
+         "name": "Mo Dao Zu Shi-S3E05 [720p].mp4",
+         "size": 644111887
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1f79rNSGvDxKUmHx_OdoE9FOWHIyT1TVh",
+         "name": "Mo Dao Zu Shi-S3E05 [480p].mp4",
+         "size": 310872115
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1M9nppHF-ZDcEaEATlkAmBgSTrQyDNVtx",
+         "name": "Mo Dao Zu Shi-S3E06 [1080p].mp4",
+         "size": 1318266826
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1XhzMQnDunewHV3Wzj-Z75243X7RFDl6I",
+         "name": "Mo Dao Zu Shi-S3E06 [720p].mp4",
+         "size": 724581121
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1PAUA9woaQniwV1Up05fkvNgpN-g12zhb",
+         "name": "Mo Dao Zu Shi-S3E07 [1080p].mp4",
+         "size": 1345665269
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1QrKVwmj1e-8rSt-NjtEVokfOnm0XXopb",
+         "name": "Mo Dao Zu Shi-S3E07 [720p].mp4",
+         "size": 712433224
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1DIDJ2nURP-BMIgKHNRwijbZWYg5XBY_8",
+         "name": "Mo Dao Zu Shi-S3E08 [1080p].mp4",
+         "size": 1344438571
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1D_JDANhRydafhBwCggzvkHY9BWeE3jC2",
+         "name": "Mo Dao Zu Shi-S3E08 [720p].mp4",
+         "size": 753132018
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "12AQcmlCYHBnpoB35VeqWC52U4bCZmTkW",
+         "name": "Mo Dao Zu Shi-S3E09 [1080p].mp4",
+         "size": 1345441189
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1GBrzYZvVU42m95dq1IERa8Nwm0IDgXfQ",
+         "name": "Mo Dao Zu Shi-S3E09 [720p].mp4",
+         "size": 722605132
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1nlZJ6Jl7BDTnmVD0GuRStIiidQJqMMlO",
+         "name": "Mo Dao Zu Shi-S3E10 [1080p].mp4",
+         "size": 1448712624
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1LOfcgo6JTn-PSE-DNnOnodCBsGUqY5qm",
+         "name": "Mo Dao Zu Shi-S3E10 [720p].mp4",
+         "size": 726014199
+        },
+        {
+         "quality": "480p",
+         "drive_id": "17-DzJIgIWdhiCO68MYlJkDfD8f5s9BFh",
+         "name": "Mo Dao Zu Shi-S3E10 [480p].mp4",
+         "size": 299254974
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1IkI04NKfxltWTPht18bVUMm6Ozcf1JV2",
+         "name": "Mo Dao Zu Shi-S3E11 [1080p].mp4",
+         "size": 1265023392
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1pnuyg-yn0EQoEofyNawHGDTirkzQyGMs",
+         "name": "Mo Dao Zu Shi-S3E11 [720p].mp4",
+         "size": 658554797
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1qbypJz9AIOWm3G8i05dthugOBtkLQ7Y7",
+         "name": "Mo Dao Zu Shi-S3E12 [1080p].mp4",
+         "size": 1384102137
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Oj0qhA5dUToDDinokduCLQYWgQvW3Upj",
+         "name": "Mo Dao Zu Shi-S3E12 [720p].mp4",
+         "size": 711705525
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "بلاك جاك",
+   "alt": [
+    "Black Jack"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234a1024%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2312060a%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%9C%9A%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EBLACK%20JACK%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%A8%D9%84%D8%A7%D9%83%20%D8%AC%D8%A7%D9%83%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1iqGmuHMMgedn1uwpJAn2KOVLK6yyDhpc",
+         "name": "Black Jack-S1E01 [720p].mp4",
+         "size": 638075695
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Sgt-Hu9nXXCRn3RKS16pHdDoAUhE147Z",
+         "name": "Black Jack-S1E01 [480p].mp4",
+         "size": 302547779
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1TcgbBUS_5ScubCXAIqMq_ndRaVYJbYvv",
+         "name": "Black Jack-S1E02 [720p].mp4",
+         "size": 709430509
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1S5ewKbGuGv3pYv6wTkEtf_wDQ86cq-dG",
+         "name": "Black Jack-S1E02 [480p].mp4",
+         "size": 342055967
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1H001n0i07ufR9T3b1h6cTZpt-AOy_jpw",
+         "name": "Black Jack-S1E03 [720p].mp4",
+         "size": 685632781
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1YxTAD1PLdJV85BQ4V4tacPpYUEKJz5Md",
+         "name": "Black Jack-S1E03 [480p].mp4",
+         "size": 351723054
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1FAFjAiy2yhKvqXXAL1xOi68vArf2SNut",
+         "name": "Black Jack-S1E04 [720p].mp4",
+         "size": 716747083
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1vSw-t_DG4yNBbPhrSyM78mwNNu7Xc_6s",
+         "name": "Black Jack-S1E04 [480p].mp4",
+         "size": 295813061
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ZWB2ikOp87pnE_vU9hn83aq4itn9hdsN",
+         "name": "Black Jack-S1E05 [720p].mp4",
+         "size": 655206078
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1DJ64HrUJBkQBI953iMIBLUyKaEt01rIw",
+         "name": "Black Jack-S1E05 [480p].mp4",
+         "size": 335881809
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1PgC9cRyy2d-Rh0BmnxI23zBsUr72RHbk",
+         "name": "Black Jack-S1E06 [720p].mp4",
+         "size": 665841980
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1d64UiUqM58gMNolQ8CnvOw1lP2Qn08J5",
+         "name": "Black Jack-S1E06 [480p].mp4",
+         "size": 329918814
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1picBw8N921r2zpb7eiQw_KPIDpIRzLSY",
+         "name": "Black Jack-S1E07 [720p].mp4",
+         "size": 709034476
+        },
+        {
+         "quality": "480p",
+         "drive_id": "11uwxkRGpuuqC72WG-v-VAZsiwOwQK7y_",
+         "name": "Black Jack-S1E07 [480p].mp4",
+         "size": 331365634
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1ojL5eUp7G8HhcKcIzYutHD6bFn5bfYZJ",
+         "name": "Black Jack-S1E08 [720p].mp4",
+         "size": 677737341
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1XuE84Av4XtWo1X9T8WyS4ywNBJxXuO4D",
+         "name": "Black Jack-S1E08 [480p].mp4",
+         "size": 331299370
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1IUEE24NkLKkliK4ga-M1bsmsTMLXM0L3",
+         "name": "Black Jack-S1E09 [720p].mp4",
+         "size": 687474962
+        },
+        {
+         "quality": "480p",
+         "drive_id": "14aBV5ilA3eHexa1Kfy_eUqlVLussNdLT",
+         "name": "Black Jack-S1E09 [480p].mp4",
+         "size": 340906092
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Bynrn89xk3qyF4A__5uRvxEgEMspp2sL",
+         "name": "Black Jack-S1E10 [720p].mp4",
+         "size": 644266724
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Dpn7tRsFeNeLxq2JjXLe89hle1QJY2CX",
+         "name": "Black Jack-S1E10 [480p].mp4",
+         "size": 303827589
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Lk6ojvWp3pdvGkmVMd7orDxp4FxeuA2e",
+         "name": "Black Jack-S1E11 [720p].mp4",
+         "size": 704931495
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Kou3-6f4ja9Wi544QTpQeHE3C4ICBtr9",
+         "name": "Black Jack-S1E11 [480p].mp4",
+         "size": 348824874
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1neFUPKAM3tYMzzdrtjHaUFovVvwCsQqJ",
+         "name": "Black Jack-S1E12 [720p].mp4",
+         "size": 712133275
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1pDa7VeC42JTGPXJIeeQdGh0TA-D31B7w",
+         "name": "Black Jack-S1E12 [480p].mp4",
+         "size": 351765172
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "جوسيك",
+   "alt": [
+    "Gosick"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233d2a52%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23120c1c%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%97%88%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EGOSICK%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%AC%D9%88%D8%B3%D9%8A%D9%83%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1GaQbcXa6BFNu6zL1YyEH_KnxROWL5RO-",
+         "name": "Gosick-S1E01 [1080p].mp4",
+         "size": 1258152815
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1tO7vG6Iuihm35hl1KLhvGsKibyQ4fcD1",
+         "name": "Gosick-S1E01 [720p].mp4",
+         "size": 650912787
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1LjwnVlSXXT7lKuKFkVABoGqYIRqTe1UF",
+         "name": "Gosick-S1E02 [1080p].mp4",
+         "size": 1441491534
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1xs7yiAw81CDnq1awEjOqYU2I6wfjXRIG",
+         "name": "Gosick-S1E02 [720p].mp4",
+         "size": 725644590
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1loGc3eMGrAp4yJn30uWvuhFt7KNsfDOU",
+         "name": "Gosick-S1E03 [1080p].mp4",
+         "size": 1462050700
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1yA-ENRBDmXKpmCgZ4d7slkR0HjnvHi-5",
+         "name": "Gosick-S1E03 [720p].mp4",
+         "size": 671406310
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1jRvy3MnShx81L2wL4FQh5RV0jtv8M_25",
+         "name": "Gosick-S1E04 [1080p].mp4",
+         "size": 1453880182
+        },
+        {
+         "quality": "720p",
+         "drive_id": "100vH4o5T7b_5p4XJz6C2EXsi_Mvb6hFT",
+         "name": "Gosick-S1E04 [720p].mp4",
+         "size": 635049113
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1dfqQ1BBSWF2znbJe90w7K3-dqFEVx7JF",
+         "name": "Gosick-S1E05 [1080p].mp4",
+         "size": 1380316484
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1fM5k348Hw2up3ZZZwRHOS5opa55ASEbp",
+         "name": "Gosick-S1E05 [720p].mp4",
+         "size": 659545225
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1Ksh_RKxb9Qkq5duNVFhvNdsXu10rAIGC",
+         "name": "Gosick-S1E05 [480p].mp4",
+         "size": 349394446
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1FLQLcMzbMvUfO6eVchrJ4Rr_jzUa0g_g",
+         "name": "Gosick-S1E06 [1080p].mp4",
+         "size": 1260582426
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1eUuty_Yek1sGyeG2wkWcLrLkt0ba0MfU",
+         "name": "Gosick-S1E06 [720p].mp4",
+         "size": 699727726
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1PXwwdJK0uKUQeDuX3nO7zTBOV9xeeuwa",
+         "name": "Gosick-S1E07 [1080p].mp4",
+         "size": 1348591945
+        },
+        {
+         "quality": "720p",
+         "drive_id": "15_64kI7flj4yZy9DMt4LAhj2bQGr_5pc",
+         "name": "Gosick-S1E07 [720p].mp4",
+         "size": 662478968
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1rs5D-7JILwhzEDm96TyN7pcwnEtrUde0",
+         "name": "Gosick-S1E08 [1080p].mp4",
+         "size": 1294885123
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1AXJqHcIEVqd4gC2h-0NGo3uhRoCTgcJ3",
+         "name": "Gosick-S1E08 [720p].mp4",
+         "size": 709018269
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "127S9yfobknfCHq4Av50KCn4BaYPCcUT_",
+         "name": "Gosick-S1E09 [1080p].mp4",
+         "size": 1471462225
+        },
+        {
+         "quality": "720p",
+         "drive_id": "11XukPUesPkrhw6oPW8Ovqc2Cwk93iEvx",
+         "name": "Gosick-S1E09 [720p].mp4",
+         "size": 743982691
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bbPBerWwsdzqxSe8JGzZlplGsNT8zZ4g",
+         "name": "Gosick-S1E10 [1080p].mp4",
+         "size": 1438256202
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1E-HIFWU1uhQceqV_ssbIotQjQRZbS9NQ",
+         "name": "Gosick-S1E10 [720p].mp4",
+         "size": 642982107
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1bJe-hUXS91q9xw039KkFMaQuNabjZyfj",
+         "name": "Gosick-S1E10 [480p].mp4",
+         "size": 351258441
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1wZGfTj0sgObj0rqT49kGGewKGkHxzAnR",
+         "name": "Gosick-S1E11 [1080p].mp4",
+         "size": 1257021796
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1NqdR1mi0dGmiFklkb7mY6N0wQAszwwqF",
+         "name": "Gosick-S1E11 [720p].mp4",
+         "size": 732535909
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1xtnLLFLMAM_9wb4kzLKuyQW8UAyO9juj",
+         "name": "Gosick-S1E12 [1080p].mp4",
+         "size": 1413966278
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1uvPiz31nTd03184BhgtAEedNctZkaqB7",
+         "name": "Gosick-S1E12 [720p].mp4",
+         "size": 728380392
+        }
+       ]
+      },
+      {
+       "number": 13,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "18AaGEctql1yngnhPUs0vH6I5gJKjsjRw",
+         "name": "Gosick-S1E13 [1080p].mp4",
+         "size": 1347343180
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1URfaeI_tA3iUF2i6JjT3w_Y9WW1LeVdc",
+         "name": "Gosick-S1E13 [720p].mp4",
+         "size": 729976716
+        }
+       ]
+      },
+      {
+       "number": 14,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1x3xri6Yi5UN-HSJ3V-2H4X5bitzLI5YD",
+         "name": "Gosick-S1E14 [1080p].mp4",
+         "size": 1281165248
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1u7MRLj9xs37HEQulqZauH7JPOueJnm_y",
+         "name": "Gosick-S1E14 [720p].mp4",
+         "size": 681465745
+        }
+       ]
+      },
+      {
+       "number": 15,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bGUj2mXTu5PzVjS4F0yPvSfoUWRoMsyz",
+         "name": "Gosick-S1E15 [1080p].mp4",
+         "size": 1389444032
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1uO5IRqrXAufNOUwLWp6pXbBKcyeCq0Ro",
+         "name": "Gosick-S1E15 [720p].mp4",
+         "size": 703179907
+        },
+        {
+         "quality": "480p",
+         "drive_id": "11kC-sJKB0kZwMiHEWeHOv94nXUBUzKws",
+         "name": "Gosick-S1E15 [480p].mp4",
+         "size": 294547190
+        }
+       ]
+      },
+      {
+       "number": 16,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1sJUn2Zbx2UsUsU6oFpW918OWia1vUBBY",
+         "name": "Gosick-S1E16 [1080p].mp4",
+         "size": 1327996147
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1ptfaO6Yp5Vcl6PEC-Aoz0nyFfd_0UEqk",
+         "name": "Gosick-S1E16 [720p].mp4",
+         "size": 703446292
+        }
+       ]
+      },
+      {
+       "number": 17,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1o-GADzAvXFzKBbzmPdgxakmKHOjos6jE",
+         "name": "Gosick-S1E17 [1080p].mp4",
+         "size": 1444796723
+        },
+        {
+         "quality": "720p",
+         "drive_id": "12S7hQYkBHI33RmxIof756nM2nPCubaRD",
+         "name": "Gosick-S1E17 [720p].mp4",
+         "size": 671288920
+        }
+       ]
+      },
+      {
+       "number": 18,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1M4Aqg6xGlNHG9h2xqH1DO6os0mstiJiI",
+         "name": "Gosick-S1E18 [1080p].mp4",
+         "size": 1342463496
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1lNyZWJ_4FzwXl4qinOwsz9kLHUDuARpN",
+         "name": "Gosick-S1E18 [720p].mp4",
+         "size": 669302950
+        }
+       ]
+      },
+      {
+       "number": 19,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1piwMTi_n6Ypzot5ybTEy7SeHGMrYDrYQ",
+         "name": "Gosick-S1E19 [1080p].mp4",
+         "size": 1430067986
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1FQZenrkhQmrOh2cFpDMXDsfz4bKRcjoc",
+         "name": "Gosick-S1E19 [720p].mp4",
+         "size": 702306212
+        }
+       ]
+      },
+      {
+       "number": 20,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1TZhiRcPFrZZbTqhjdIDqcgsnmjBWFulF",
+         "name": "Gosick-S1E20 [1080p].mp4",
+         "size": 1311354295
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1SRwHJ-9m7t0teLOrSvLAsGAIWgz-McDi",
+         "name": "Gosick-S1E20 [720p].mp4",
+         "size": 756110416
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1_n9mG35GRBc-idLdnhuXaaDVO7zCFlD0",
+         "name": "Gosick-S1E20 [480p].mp4",
+         "size": 338375143
+        }
+       ]
+      },
+      {
+       "number": 21,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1U0l7zyDGPeuk03GsGljKhV1ehwylUZDz",
+         "name": "Gosick-S1E21 [1080p].mp4",
+         "size": 1263713096
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1vQpKMqafH--Kerk9ygQpoLmMD0q5yVNR",
+         "name": "Gosick-S1E21 [720p].mp4",
+         "size": 710503311
+        }
+       ]
+      },
+      {
+       "number": 22,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1DD0sfSvkNHFdEGZqnvPtkjCTS_0Oa_-V",
+         "name": "Gosick-S1E22 [1080p].mp4",
+         "size": 1311185451
+        },
+        {
+         "quality": "720p",
+         "drive_id": "141xv_qDg5FNBUw4jUsai1oSceSbiv9Ku",
+         "name": "Gosick-S1E22 [720p].mp4",
+         "size": 698550661
+        }
+       ]
+      },
+      {
+       "number": 23,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ViQ1sIT4PRdMihZxtjcJ49sMOZ6jiIbx",
+         "name": "Gosick-S1E23 [1080p].mp4",
+         "size": 1402156211
+        },
+        {
+         "quality": "720p",
+         "drive_id": "11IaYWnLs3yWnjSvTCWWkRe-1DsAEbHHE",
+         "name": "Gosick-S1E23 [720p].mp4",
+         "size": 697429852
+        }
+       ]
+      },
+      {
+       "number": 24,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1OVt3REZ4HdDly4bl4jOw_R_KhUetDhju",
+         "name": "Gosick-S1E24 [1080p].mp4",
+         "size": 1301974308
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1FeQaGdVuD3jnbwAGMDAMKdQofWXzddPu",
+         "name": "Gosick-S1E24 [720p].mp4",
+         "size": 740738061
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ريفنجر",
+   "alt": [
+    "Revenger"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235c2020%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23180a0a%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E5%88%80%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3EREVENGER%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%B1%D9%8A%D9%81%D9%86%D8%AC%D8%B1%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1J3YixJUAWBSEVkUEKZrEH0ssrPzrC9ih",
+         "name": "Revenger-S1E01 [1080p].mp4",
+         "size": 1262612058
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1RsRF9q8S6TVQAuTjLBDnlPNHsljxIUOD",
+         "name": "Revenger-S1E01 [720p].mp4",
+         "size": 680330999
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1bRvKnSMXZlBJMzAxksRWmN_5nISjDjo7",
+         "name": "Revenger-S1E02 [1080p].mp4",
+         "size": 1330467087
+        },
+        {
+         "quality": "720p",
+         "drive_id": "125HAkal3BS1TKIytPb1_YcEFayJ1VwSW",
+         "name": "Revenger-S1E02 [720p].mp4",
+         "size": 757954334
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1OYEtHsD0_hWaZV488SU02eHG2qIZIm6h",
+         "name": "Revenger-S1E03 [1080p].mp4",
+         "size": 1341413540
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1w_gaJO87nvvdHSBJkAjnnC4ziuALcnGw",
+         "name": "Revenger-S1E03 [720p].mp4",
+         "size": 742594517
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1pRrvMQ4FCdueXG4g5L8oA070nI1FpZtE",
+         "name": "Revenger-S1E04 [1080p].mp4",
+         "size": 1243793807
+        },
+        {
+         "quality": "720p",
+         "drive_id": "18HWql8YpDIBfPv1L1eYTklkxlSRbIHZl",
+         "name": "Revenger-S1E04 [720p].mp4",
+         "size": 727139426
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1W7Z_olMrDhIsw86GJqZZ0YPdGLDx5SlG",
+         "name": "Revenger-S1E05 [1080p].mp4",
+         "size": 1401763369
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1mPhwVY3PFsP58ZsWihAQxDyE8ghD4tro",
+         "name": "Revenger-S1E05 [720p].mp4",
+         "size": 655358891
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1GNLjlZLAEdmD45k0px-DLdDq9kLLp--E",
+         "name": "Revenger-S1E05 [480p].mp4",
+         "size": 312505932
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1ENrfOquvjlhKBibo8pNB8EyLzpHeoED1",
+         "name": "Revenger-S1E06 [1080p].mp4",
+         "size": 1399101495
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1Raxw8guxIggLe750Zkj_PWRUoIcpXTJB",
+         "name": "Revenger-S1E06 [720p].mp4",
+         "size": 643601349
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "",
+         "name": "Revenger-S1E07 [1080p].mp4",
+         "size": 0
+        },
+        {
+         "quality": "720p",
+         "drive_id": "",
+         "name": "Revenger-S1E07 [720p].mp4",
+         "size": 0
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "",
+         "name": "Revenger-S1E08 [1080p].mp4",
+         "size": 0
+        },
+        {
+         "quality": "720p",
+         "drive_id": "",
+         "name": "Revenger-S1E08 [720p].mp4",
+         "size": 0
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1TKuvKbY_-Jak5m8JSII42DzovvTsOEah",
+         "name": "Revenger-S1E09 [1080p].mp4",
+         "size": 1413462389
+        },
+        {
+         "quality": "720p",
+         "drive_id": "18u-gkFdKk_1gJPF9t6dVse-dGY8xZGM0",
+         "name": "Revenger-S1E09 [720p].mp4",
+         "size": 676364052
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1t_nSzhG3RJ_O0_MuUf8p7uop5OmVM9I8",
+         "name": "Revenger-S1E10 [1080p].mp4",
+         "size": 1410959707
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1YMkh-dHANIKk9a2edkk76AAKJVDFN5be",
+         "name": "Revenger-S1E10 [720p].mp4",
+         "size": 636930939
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1uO3iYww6CASBZLMDl83x_mj4oCpPM8Om",
+         "name": "Revenger-S1E10 [480p].mp4",
+         "size": 327161081
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1iclmZJvpfF2F4gmwEFmoxfnpuj4aYAkU",
+         "name": "Revenger-S1E11 [1080p].mp4",
+         "size": 1345858293
+        },
+        {
+         "quality": "720p",
+         "drive_id": "15AUH-fsDz9mQ6fbIgaOkxV1CVyw1u6PH",
+         "name": "Revenger-S1E11 [720p].mp4",
+         "size": 725050986
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "1080p",
+         "drive_id": "1JyVkriqhjWJyAHgUOeAps4zqiaLFN1nd",
+         "name": "Revenger-S1E12 [1080p].mp4",
+         "size": 1469529056
+        },
+        {
+         "quality": "720p",
+         "drive_id": "1gwJc7t5VYeASm6cRKfrm5cPlNd7AQyS7",
+         "name": "Revenger-S1E12 [720p].mp4",
+         "size": 667614692
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "سكول دايز",
+   "alt": [
+    "School Days"
+   ],
+   "poster": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22900%22%20viewBox%3D%220%200%20600%20900%22%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231b3a56%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2308131d%22%2F%3E%20%3C%2FlinearGradient%3E%20%3CradialGradient%20id%3D%22v%22%20cx%3D%2250%25%22%20cy%3D%2238%25%22%20r%3D%2272%25%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220.16%22%2F%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22%20stop-opacity%3D%220.55%22%2F%3E%20%3C%2FradialGradient%3E%20%3C%2Fdefs%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23g%29%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22196%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.07%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22248%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.13%22%20stroke-width%3D%222%22%2F%3E%20%3Ccircle%20cx%3D%22300%22%20cy%3D%22300%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%221.5%22%2F%3E%20%3Ctext%20x%3D%22300%22%20y%3D%22352%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%22150%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%20text-anchor%3D%22middle%22%3E%E2%9C%BF%3C%2Ftext%3E%20%3Crect%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22url%28%23v%29%22%2F%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22600%22%20height%3D%22900%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-opacity%3D%220.10%22%20stroke-width%3D%222%22%2F%3E%20%3Ctext%20x%3D%2248%22%20y%3D%2288%22%20font-family%3D%22Noto%20Sans%20Arabic%2C%20sans-serif%22%20font-size%3D%2217%22%20letter-spacing%3D%222.4%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.55%22%20text-anchor%3D%22start%22%20direction%3D%22ltr%22%3ESCHOOL%20DAYS%3C%2Ftext%3E%20%3Ctext%20y%3D%22560%22%20font-family%3D%22Noto%20Kufi%20Arabic%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%221%22%20direction%3D%22rtl%22%20text-anchor%3D%22start%22%20x%3D%22552%22%3E%D8%B3%D9%83%D9%88%D9%84%20%D8%AF%D8%A7%D9%8A%D8%B2%3C%2Ftext%3E%20%3Crect%20x%3D%22452%22%20y%3D%22806%22%20width%3D%22100%22%20height%3D%223%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.4%22%2F%3E%20%3C%2Fsvg%3E",
+   "seasons": [
+    {
+     "name": "الموسم الأول",
+     "episodes": [
+      {
+       "number": 1,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1tYcXE884XEmAYySgrss4LZxO_AF8d1tc",
+         "name": "School Days-S1E01 [720p].mp4",
+         "size": 706791875
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1fIWUNVfbQ5zMmmGwGFsqQRBV-t5zebR4",
+         "name": "School Days-S1E01 [480p].mp4",
+         "size": 342522099
+        }
+       ]
+      },
+      {
+       "number": 2,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1K1-MWbbOHiawjzlneB4SckEMz_xYKLnF",
+         "name": "School Days-S1E02 [720p].mp4",
+         "size": 645377703
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1wo0WTomYx_eUS8zu_O-XS8os_ONbaQV4",
+         "name": "School Days-S1E02 [480p].mp4",
+         "size": 324383652
+        }
+       ]
+      },
+      {
+       "number": 3,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1Bqv1IheXmNU1aoK6or5p_QezaM4TFLWg",
+         "name": "School Days-S1E03 [720p].mp4",
+         "size": 647860779
+        },
+        {
+         "quality": "480p",
+         "drive_id": "17ROw8EjplRxuIz5RUr1LBqNExKjrTCWt",
+         "name": "School Days-S1E03 [480p].mp4",
+         "size": 334528054
+        }
+       ]
+      },
+      {
+       "number": 4,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1CvmsRcEcBe6GJ9cd51HfP-R9uSsFgP1N",
+         "name": "School Days-S1E04 [720p].mp4",
+         "size": 691850353
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1hBSMcLR4s9xRVwcqR_KXJYuvt7GmIwBl",
+         "name": "School Days-S1E04 [480p].mp4",
+         "size": 340593778
+        }
+       ]
+      },
+      {
+       "number": 5,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1THP7FWSLJ4RS07Zsdy11HRd5I15PtpTN",
+         "name": "School Days-S1E05 [720p].mp4",
+         "size": 661027196
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1FaFbMt7Bs346Q1TJ5_eIEULqWWQDiiW5",
+         "name": "School Days-S1E05 [480p].mp4",
+         "size": 320628497
+        }
+       ]
+      },
+      {
+       "number": 6,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1MM7SgacQ6IBqHeos08p5Pq9TcR40rVoc",
+         "name": "School Days-S1E06 [720p].mp4",
+         "size": 642879705
+        },
+        {
+         "quality": "480p",
+         "drive_id": "12GsAIX0gw34NMICdPXNa3usw0yE_5bZp",
+         "name": "School Days-S1E06 [480p].mp4",
+         "size": 324722825
+        }
+       ]
+      },
+      {
+       "number": 7,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1VBiRo3_LGVLkshV7ulVFYbDBP4JMzMfp",
+         "name": "School Days-S1E07 [720p].mp4",
+         "size": 739513884
+        },
+        {
+         "quality": "480p",
+         "drive_id": "16kSQsxAPW_99QE3Dt2wXpkERSAYqSk_j",
+         "name": "School Days-S1E07 [480p].mp4",
+         "size": 307191040
+        }
+       ]
+      },
+      {
+       "number": 8,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "183ojaHFTRjexY3ZQN9YJx5T2k-VmlL3g",
+         "name": "School Days-S1E08 [720p].mp4",
+         "size": 702662297
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1oAJBTZumCNTNh4uPZrttH1geQu8caqpD",
+         "name": "School Days-S1E08 [480p].mp4",
+         "size": 314874142
+        }
+       ]
+      },
+      {
+       "number": 9,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1sPFEgJE_QApVd_TUV_es3JHQwYRR21OE",
+         "name": "School Days-S1E09 [720p].mp4",
+         "size": 700588548
+        },
+        {
+         "quality": "480p",
+         "drive_id": "1iW9UOVuQNlcs5xNfD0YI7OQ5eGOyz1fd",
+         "name": "School Days-S1E09 [480p].mp4",
+         "size": 323461441
+        }
+       ]
+      },
+      {
+       "number": 10,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1d_eywFWIEE7RoPJ6c8IYVWL8VpchqiJW",
+         "name": "School Days-S1E10 [720p].mp4",
+         "size": 754708263
+        },
+        {
+         "quality": "480p",
+         "drive_id": "13i8kHNXTsgogVtBLWERoO0Dqyvin6pWa",
+         "name": "School Days-S1E10 [480p].mp4",
+         "size": 342192580
+        }
+       ]
+      },
+      {
+       "number": 11,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "1mED3UXbL9B_ZlabAi6ZZv6XXiFGYkpxa",
+         "name": "School Days-S1E11 [720p].mp4",
+         "size": 654503729
+        },
+        {
+         "quality": "480p",
+         "drive_id": "19IchrCkEg9rQIjQIfcK4qO-R5vUmMkD5",
+         "name": "School Days-S1E11 [480p].mp4",
+         "size": 305759687
+        }
+       ]
+      },
+      {
+       "number": 12,
+       "files": [
+        {
+         "quality": "720p",
+         "drive_id": "",
+         "name": "School Days-S1E12 [720p].mp4",
+         "size": 0
+        },
+        {
+         "quality": "480p",
+         "drive_id": "",
+         "name": "School Days-S1E12 [480p].mp4",
+         "size": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -10,7 +10,6 @@ const CATALOGUE_URL = 'catalogue.json';
 
 /* ---------- روابط درايف ---------- */
 const drivePreview  = id => 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/preview';
-const driveView     = id => 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/view';
 const driveDownload = id => 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(id);
 const driveThumb    = id => 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w800';
 
@@ -95,15 +94,23 @@ function norm(s) {
     .replace(/(^|\s)ال/g, '$1');
 }
 
+const ICON = {
+  layers: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8 4-8 4-8-4 8-4z"></path><path d="M4 12.5l8 4 8-4"></path><path d="M4 17l8 4 8-4"></path></svg>',
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg>',
+  warn: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5"></path><circle cx="12" cy="16.6" r=".9" fill="currentColor" stroke="none"></circle></svg>',
+  playSolid: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg>'
+};
+
 /* ---------- حالة الموقع ---------- */
 const state = {
   catalogue: null,
-  loadError: null,
   query: '',
   route: { name: 'grid' },
-  fileIdx: 0,
+  trackIdx: 0,
+  partIdx: 0,
   playing: false,
   forcePlay: false,
+  lastKey: null,
   progress: store.get(KEY_PROGRESS, {}),
   qualityPref: store.get(KEY_QUALITY, null)
 };
@@ -119,6 +126,30 @@ function posterUrl(value) {
 }
 function slug(title) {
   return norm(title).replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '') || 'anime';
+}
+
+/* الملفات تُجمَّع حسب الجودة: كل جودة مسار (track)، وتكرار الجودة نفسها = أجزاء */
+function buildTracks(files) {
+  const order = [];
+  const map = new Map();
+  files.forEach(f => {
+    const key = f.quality || 'الملف';
+    if (!map.has(key)) { map.set(key, []); order.push(key); }
+    map.get(key).push(f);
+  });
+  return order.map(quality => {
+    const parts = map.get(quality);
+    parts.forEach((f, i) => { f.part = i + 1; f.parts = parts.length; });
+    const playable = parts.filter(f => f.drive_id);
+    return {
+      quality,
+      files: parts,
+      parts: parts.length,
+      size: parts.reduce((s, f) => s + (f.size || 0), 0),
+      rank: Math.max.apply(null, parts.map(f => f.rank || 0)),
+      available: playable.length
+    };
+  });
 }
 
 function normalizeCatalogue(raw) {
@@ -143,19 +174,21 @@ function normalizeCatalogue(raw) {
             };
           })
           .sort((x, y) => y.rank - x.rank);
-        return { number: Number(e.number) || 0, files };
+        const tracks = buildTracks(files);
+        return {
+          number: Number(e.number) || 0,
+          files,
+          tracks,
+          hasSource: files.some(f => f.drive_id)
+        };
       }).sort((x, y) => x.number - y.number);
 
-      return {
-        name: String(s.name || ('الموسم ' + (si + 1))),
-        episodes,
-        index: si
-      };
+      return { name: String(s.name || ('الموسم ' + (si + 1))), episodes, index: si };
     });
 
     const totalEpisodes = seasons.reduce((sum, s) => sum + s.episodes.length, 0);
     const availableEpisodes = seasons.reduce(
-      (sum, s) => sum + s.episodes.filter(e => e.files.some(f => f.drive_id)).length, 0);
+      (sum, s) => sum + s.episodes.filter(e => e.hasSource).length, 0);
 
     return {
       index,
@@ -173,26 +206,27 @@ function normalizeCatalogue(raw) {
 }
 
 /* ---------- اختيار أفضل جودة ---------- */
-function bestFileIndex(files) {
-  const available = files.map((f, i) => ({ f, i })).filter(x => x.f.drive_id);
-  if (!available.length) return -1;
+function bestTrackIndex(tracks) {
+  const open = tracks.map((t, i) => ({ t, i })).filter(x => x.t.available > 0);
+  if (!open.length) return -1;
   if (state.qualityPref) {
-    const match = available.find(x => x.f.quality === state.qualityPref);
+    const match = open.find(x => x.t.quality === state.qualityPref);
     if (match) return match.i;
   }
-  available.sort((a, b) => b.f.rank - a.f.rank);
-  return available[0].i;
+  open.sort((a, b) => b.t.rank - a.t.rank);
+  return open[0].i;
 }
 
 /* ---------- قراءة الرابط ---------- */
 function parseHash() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
-  const route = { name: 'grid', animeIdx: null, seasonIdx: 0, epNumber: null };
+  const route = { name: 'grid', animeIdx: null, seasonIdx: 0, epNumber: null, view: 'anime' };
   if (parts[0] === 'a' && parts[1] != null && !isNaN(Number(parts[1]))) {
     route.name = 'anime';
     route.animeIdx = Number(parts[1]);
     if (parts[2] === 's' && parts[3] != null && !isNaN(Number(parts[3]))) route.seasonIdx = Number(parts[3]);
-    if (parts[4] === 'e' && parts[5] != null && !isNaN(Number(parts[5]))) route.epNumber = Number(parts[5]);
+    if (parts[4] === 'download') route.view = 'download';
+    else if (parts[4] === 'e' && parts[5] != null && !isNaN(Number(parts[5]))) route.epNumber = Number(parts[5]);
   }
   return route;
 }
@@ -202,33 +236,46 @@ function go(hash) {
   else location.hash = hash;
 }
 
+function episodeHash(animeIdx, seasonIdx, epNumber) {
+  return '#/a/' + animeIdx + '/s/' + seasonIdx + '/e/' + epNumber;
+}
+
 /* ---------- الشبكة ---------- */
 function filteredAnime() {
   const q = norm(state.query);
   const list = state.catalogue.anime;
   if (!q) return list;
-  return list.filter(a =>
-    norm(a.title).includes(q) || a.alt.some(t => norm(t).includes(q))
-  );
+  return list.filter(a => norm(a.title).includes(q) || a.alt.some(t => norm(t).includes(q)));
+}
+
+function progressOf(a) {
+  const p = state.progress[a.key];
+  if (!p) return null;
+  const season = a.seasons[p.season];
+  if (!season) return null;
+  const ep = season.episodes.find(e => e.number === p.episode);
+  if (!ep) return null;
+  const flat = a.seasons.flatMap(s => s.episodes);
+  const idx = flat.findIndex(e => e === ep);
+  return { ...p, seasonName: season.name, ratio: Math.min(1, (idx + 1) / Math.max(1, flat.length)) };
 }
 
 function cardHTML(a) {
   const initial = (a.title.trim()[0] || '؟');
-  const progress = state.progress[a.key];
-  const resumeBadge = progress
-    ? `<span class="resume">وصلت ${esc(String(progress.episode))}</span>` : '';
+  const p = progressOf(a);
   const poster = a.poster
     ? `<img src="${esc(a.poster)}" alt="" loading="lazy" decoding="async"
          onerror="this.parentNode.classList.add('noimg')">`
     : '';
   return `
-    <button class="card" type="button" data-i="${a.index}" aria-label="${esc(a.title)}">
+    <button class="card" type="button" data-i="${a.index}" aria-label="${esc(a.title)} — ${esc(epLabel(a.totalEpisodes))}">
       <span class="poster${a.poster ? '' : ' noimg'}" data-letter="${esc(initial)}">
         ${poster}
-        <span class="badge">${esc(epLabel(a.totalEpisodes))}</span>
-        ${resumeBadge}
+        <span class="badge">${ICON.layers}${esc(epLabel(a.totalEpisodes))}</span>
+        ${p ? `<span class="card-progress"><i style="width:${Math.round(p.ratio * 100)}%"></i></span>` : ''}
       </span>
       <span class="card-title">${esc(a.title)}</span>
+      ${a.seasons.length > 1 ? `<span class="card-sub">${esc(seasonLabel(a.seasons.length))}</span>` : ''}
     </button>`;
 }
 
@@ -237,68 +284,102 @@ function renderGrid() {
   const list = filteredAnime();
   grid.innerHTML = list.map(cardHTML).join('');
   $('#gridEmpty').hidden = list.length > 0;
+  $('#libraryTitle').textContent = state.query ? 'نتائج البحث' : 'كل الأنمي';
   $('#resultCount').textContent = list.length === state.catalogue.anime.length
     ? titleLabel(state.catalogue.anime.length)
     : list.length + ' نتيجة';
+  renderContinue();
+}
+
+function renderContinue() {
+  const wrap = $('#continueSection');
+  const row = $('#continueRow');
+  const items = state.catalogue.anime
+    .map(a => ({ a, p: progressOf(a) }))
+    .filter(x => x.p)
+    .sort((x, y) => (y.p.at || 0) - (x.p.at || 0))
+    .slice(0, 8);
+
+  if (state.query || !items.length) { wrap.hidden = true; row.innerHTML = ''; return; }
+  wrap.hidden = false;
+  row.innerHTML = items.map(({ a, p }) => `
+    <button class="continue-card" type="button" data-i="${a.index}" data-s="${p.season}" data-e="${p.episode}"
+            aria-label="أكمل ${esc(a.title)} من الحلقة ${esc(String(p.episode))}">
+      <span class="continue-thumb">
+        ${a.poster ? `<img src="${esc(a.poster)}" alt="" loading="lazy" decoding="async">` : ''}
+      </span>
+      <span class="continue-body">
+        <strong>${esc(a.title)}</strong>
+        <span>${esc(p.seasonName)} · الحلقة ${esc(String(p.episode))}</span>
+        <span class="continue-bar"><i style="width:${Math.round(p.ratio * 100)}%"></i></span>
+      </span>
+      <span class="continue-play">${ICON.play}</span>
+    </button>`).join('');
 }
 
 /* ---------- صفحة الأنمي ---------- */
 function renderAnime(a, route) {
-  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), a.seasons.length - 1);
+  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), Math.max(0, a.seasons.length - 1));
   const season = a.seasons[seasonIdx];
+  if (!season) return;
   const multi = a.seasons.length > 1;
-  const progress = state.progress[a.key];
-  const available = season.episodes.filter(e => e.files.some(f => f.drive_id)).length;
+  const p = progressOf(a);
+  const available = season.episodes.filter(e => e.hasSource).length;
 
   const seasonsHTML = multi ? `
-    <div class="picker-label">المواسم</div>
-    <div class="seasons" role="tablist" aria-label="المواسم">
+    <div class="picker-label">الموسم</div>
+    <div class="segmented seasons" role="tablist" aria-label="المواسم">
       ${a.seasons.map(s => `
-        <button class="season${s.index === seasonIdx ? ' is-active' : ''}" type="button"
+        <button class="seg${s.index === seasonIdx ? ' is-active' : ''}" type="button"
                 role="tab" aria-selected="${s.index === seasonIdx}" data-season="${s.index}">
           ${esc(s.name)} <em>${s.episodes.length}</em>
         </button>`).join('')}
     </div>` : '';
 
   const episodesHTML = season.episodes.map(e => {
-    const hasSource = e.files.some(f => f.drive_id);
     const current = route.epNumber != null && e.number === route.epNumber;
-    const seen = progress && progress.season === seasonIdx && progress.episode === e.number;
-    const classes = ['ep', current ? 'is-current' : '', hasSource ? '' : 'soon']
-      .filter(Boolean).join(' ');
+    const seen = p && p.season === seasonIdx && p.episode === e.number;
+    const classes = ['ep', current ? 'is-current' : ''].filter(Boolean).join(' ');
     return `<button class="${classes}" type="button" data-ep="${e.number}"
-              ${hasSource ? '' : 'disabled'}
-              aria-label="الحلقة ${esc(String(e.number))}${hasSource ? '' : ' — غير متوفرة بعد'}">
+              ${e.hasSource ? '' : 'disabled'}
+              aria-label="الحلقة ${esc(String(e.number))}${e.hasSource ? '' : ' — غير متوفرة بعد'}${current ? ' — تُعرض الآن' : ''}">
               ${esc(String(e.number))}${seen && !current ? '<span class="seen-dot"></span>' : ''}
             </button>`;
   }).join('');
 
-  const resumeHTML = progress ? `
+  const resumeHTML = p ? `
     <div class="resume-row">
-      <span>آخر حلقة شاهدتها: <strong>${esc(String(progress.episode))}</strong> — ${esc(a.seasons[progress.season] ? a.seasons[progress.season].name : '')}</span>
-      <button class="btn btn-primary" type="button" data-resume="1">كمّل من هنا</button>
+      <span class="resume-text">
+        <strong>أكمل من حيث توقفت</strong>
+        <span>${esc(p.seasonName)} · الحلقة ${esc(String(p.episode))}</span>
+      </span>
+      <button class="btn btn-primary" type="button" data-resume="1">${ICON.play}أكمل المشاهدة</button>
     </div>` : '';
 
   $('#viewAnime').innerHTML = `
     <button class="back" type="button" data-back="1">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
       كل الأنمي
     </button>
 
-    <div class="anime-head">
-      <span class="poster${a.poster ? '' : ' noimg'}" data-letter="${esc(a.title.trim()[0] || '؟')}">
-        ${a.poster ? `<img src="${esc(a.poster)}" alt="" onerror="this.parentNode.classList.add('noimg')">` : ''}
-      </span>
-      <div>
-        <h2 class="anime-title">${esc(a.title)}</h2>
-        ${a.alt.length ? `<div class="anime-alt">${esc(a.alt[0])}</div>` : ''}
-        <div class="meta">
-          <span>${esc(seasonLabel(a.seasons.length))}</span>
-          <span>${esc(epLabel(a.totalEpisodes))}</span>
-          ${a.availableEpisodes !== a.totalEpisodes
-            ? `<span>${a.availableEpisodes} متاح للمشاهدة</span>` : ''}
+    <div class="anime-hero">
+      ${a.poster ? `<div class="hero-bg" style="background-image:url('${esc(a.poster)}')" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>` : ''}
+      <div class="anime-head">
+        <span class="poster${a.poster ? '' : ' noimg'}" data-letter="${esc(a.title.trim()[0] || '؟')}">
+          ${a.poster ? `<img src="${esc(a.poster)}" alt="" onerror="this.parentNode.classList.add('noimg')">` : ''}
+        </span>
+        <div>
+          <h1 class="anime-title">${esc(a.title)}</h1>
+          ${a.alt.length ? `<div class="anime-alt" dir="ltr">${esc(a.alt[0])}</div>` : ''}
+          <div class="meta">
+            <span>${esc(seasonLabel(a.seasons.length))}</span>
+            <span>${esc(epLabel(a.totalEpisodes))}</span>
+            ${a.availableEpisodes !== a.totalEpisodes
+              ? `<span class="meta-accent">${a.availableEpisodes} متاح للمشاهدة</span>` : ''}
+          </div>
+          ${resumeHTML}
         </div>
-        ${resumeHTML}
       </div>
     </div>
 
@@ -307,7 +388,13 @@ function renderAnime(a, route) {
       <div class="episodes-wrap">
         <div class="episodes-head">
           <h3>${esc(season.name)}</h3>
-          <span>${available} من ${season.episodes.length} متاح</span>
+          <span class="episodes-meta">
+            <span>${available} من ${season.episodes.length} متاح</span>
+            <a class="btn btn-ghost" href="#/a/${a.index}/s/${seasonIdx}/download">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10"></path><path d="M8 11l4 4 4-4"></path><path d="M5 19h14"></path></svg>
+              تحميل
+            </a>
+          </span>
         </div>
         <div class="episodes">${episodesHTML}</div>
       </div>
@@ -320,27 +407,36 @@ function currentContext() {
   if (route.name !== 'anime' || !state.catalogue) return null;
   const anime = state.catalogue.anime[route.animeIdx];
   if (!anime) return null;
-  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), anime.seasons.length - 1);
+  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), Math.max(0, anime.seasons.length - 1));
   const season = anime.seasons[seasonIdx];
+  if (!season) return null;
   const epIndex = season.episodes.findIndex(e => e.number === route.epNumber);
   if (epIndex < 0) return null;
-  return { anime, season, seasonIdx, episode: season.episodes[epIndex], epIndex };
+  const episode = season.episodes[epIndex];
+  const track = episode.tracks[state.trackIdx] || episode.tracks[0] || null;
+  const file = track ? (track.files[state.partIdx] || track.files[0] || null) : null;
+  return { anime, season, seasonIdx, episode, epIndex, track, file };
 }
 
 function openPlayer() {
   const ctx = currentContext();
   if (!ctx) return;
-  const chosen = bestFileIndex(ctx.episode.files);
-  state.fileIdx = chosen >= 0 ? chosen : 0;
+  const chosen = bestTrackIndex(ctx.episode.tracks);
+  state.trackIdx = chosen >= 0 ? chosen : 0;
+  state.partIdx = 0;
   state.playing = false;
   state.forcePlay = false;
   renderPlayer();
   $('#player').hidden = false;
   document.body.style.overflow = 'hidden';
+  const shell = $('.player-shell');
+  if (shell) shell.focus({ preventScroll: true });
 }
 
 function closePlayer() {
-  $('#player').hidden = true;
+  const el = $('#player');
+  if (el.hidden) return;
+  el.hidden = true;
   document.body.style.overflow = '';
   state.playing = false;
   state.forcePlay = false;
@@ -349,38 +445,31 @@ function closePlayer() {
 function renderPlayer() {
   const ctx = currentContext();
   if (!ctx) { closePlayer(); return; }
-  const { anime, season, seasonIdx, episode, epIndex } = ctx;
-
-  const files = episode.files;
-  const file = files[state.fileIdx] || null;
-  const hasSource = files.some(f => f.drive_id);
+  const { anime, season, episode, track, file } = ctx;
 
   $('#playerTitle').textContent = anime.title;
   $('#playerSub').textContent = season.name + ' · الحلقة ' + episode.number +
-    (file && file.name ? ' · ' + file.name : '');
+    (track && track.parts > 1 ? ' · الجزء ' + (state.partIdx + 1) : '');
 
   /* --- المسرح --- */
   const stage = $('#stage');
-
-  if (!hasSource || !file) {
+  if (!episode.hasSource || !file || !file.drive_id) {
     stage.innerHTML = `
       <div class="stage-warn">
         <div class="warn-inner">
-          <span class="warn-icon">!</span>
+          <span class="warn-icon">${ICON.warn}</span>
           <h3>الحلقة غير متوفرة بعد</h3>
-          <p>لم يُرفع ملف هذه الحلقة إلى المكتبة. ستظهر هنا تلقائيًا بمجرد إضافتها في <code>catalogue.json</code>.</p>
+          <p>لم يُرفع ملف هذه الحلقة إلى المكتبة. ستظهر هنا تلقائيًا بمجرد إضافتها.</p>
         </div>
       </div>`;
   } else if (file.blocked && !state.forcePlay) {
-    const downloads = files.filter(f => f.drive_id).map(f => `
+    const downloads = track.files.filter(f => f.drive_id).map(f => `
       <a class="btn${f === file ? ' btn-primary' : ''}" href="${esc(driveDownload(f.drive_id))}"
-         target="_blank" rel="noopener">
-        تحميل ${esc(f.quality || 'الملف')}${f.size ? ' · ' + esc(fmtSize(f.size)) : ''}
-      </a>`).join('');
+         target="_blank" rel="noopener">تحميل ${esc(track.quality || 'الملف')}${track.parts > 1 ? ' · الجزء ' + f.part : ''}</a>`).join('');
     stage.innerHTML = `
       <div class="stage-warn">
         <div class="warn-inner">
-          <span class="warn-icon">!</span>
+          <span class="warn-icon">${ICON.warn}</span>
           <h3>مشغّل درايف لا يشغّل ملفات ${esc(file.ext.toUpperCase())}</h3>
           <p>هذه الحلقة بصيغة <strong>${esc(file.ext.toUpperCase())}</strong>، وجوجل درايف لا يعرضها داخل المتصفح.
              نزّل الملف وشغّله على جهازك، أو جرّب التشغيل على أي حال.</p>
@@ -404,49 +493,219 @@ function renderPlayer() {
         <div class="veil"></div>
         <div class="stage-inner">
           <button class="play-btn" type="button" data-play="1" aria-label="تشغيل الحلقة">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            ${ICON.playSolid}
           </button>
-          <div class="stage-caption">تشغيل الحلقة ${esc(String(episode.number))} من جوجل درايف${file.quality ? ' · ' + esc(file.quality) : ''}</div>
+          <div class="stage-caption">الحلقة ${esc(String(episode.number))}${track ? ' · ' + esc(track.quality) : ''}${track && track.parts > 1 ? ' · الجزء ' + (state.partIdx + 1) + ' من ' + track.parts : ''}</div>
         </div>
       </div>`;
   }
 
   /* --- الجودات --- */
-  $('#qualities').innerHTML = files.length
-    ? files.map((f, i) => `
-        <button class="q${i === state.fileIdx ? ' is-active' : ''}" type="button" data-file="${i}"
-                ${f.drive_id ? '' : 'disabled'}>
-          ${esc(f.quality || 'ملف')}${f.size ? ` <small>${esc(fmtSize(f.size))}</small>` : ''}
-          ${f.drive_id ? '' : ' <small>غير متوفر</small>'}
+  $('#qualities').innerHTML = episode.tracks.length
+    ? episode.tracks.map((t, i) => `
+        <button class="seg${i === state.trackIdx ? ' is-active' : ''}" type="button" data-track="${i}"
+                ${t.available ? '' : 'disabled'}
+                aria-pressed="${i === state.trackIdx}">
+          ${esc(t.quality || 'ملف')}${t.size ? ` <small>${esc(fmtSize(t.size))}</small>` : ''}${t.available ? '' : ' <small>غير متوفر</small>'}
         </button>`).join('')
     : '';
 
-  /* --- أزرار التحميل والتنقل --- */
+  /* --- الأجزاء --- */
+  const partBox = $('#partControl');
+  if (track && track.parts > 1) {
+    partBox.hidden = false;
+    $('#partLabel').textContent = 'الجزء ' + (state.partIdx + 1) + ' من ' + track.parts;
+    $('#partPrev').disabled = state.partIdx <= 0;
+    $('#partNext').disabled = state.partIdx >= track.parts - 1;
+  } else {
+    partBox.hidden = true;
+  }
+
+  /* --- تحميل وتنقل --- */
   const dl = $('#dlBtn');
   if (file && file.drive_id) {
     dl.href = driveDownload(file.drive_id);
-    dl.textContent = 'تحميل ' + (file.quality || 'الملف');
+    dl.textContent = 'تحميل';
     dl.hidden = false;
   } else {
     dl.hidden = true;
   }
 
-  const prev = season.episodes[epIndex - 1];
-  const next = season.episodes[epIndex + 1];
-  $('#prevEp').disabled = !prev;
-  $('#nextEp').disabled = !next;
-  $('#prevEp').dataset.ep = prev ? prev.number : '';
-  $('#nextEp').dataset.ep = next ? next.number : '';
+  const prev = season.episodes[ctx.epIndex - 1];
+  const next = season.episodes[ctx.epIndex + 1];
+  const prevBtn = $('#prevEp'), nextBtn = $('#nextEp');
+  prevBtn.disabled = !prev;
+  prevBtn.dataset.ep = prev ? prev.number : '';
+  nextBtn.disabled = !next;
+  nextBtn.dataset.ep = next ? next.number : '';
+  $('#dlPageBtn').href = seasonHash(anime.index, ctx.seasonIdx, '/download');
+  $('#nextEpLabel').textContent = next ? 'الحلقة ' + next.number : 'النهاية';
+  nextBtn.setAttribute('aria-label', next ? 'الحلقة التالية: ' + next.number : 'لا توجد حلقة تالية');
 }
 
-/* ---------- التنقل ---------- */
-function episodeHash(animeIdx, seasonIdx, epNumber) {
-  return '#/a/' + animeIdx + '/s/' + seasonIdx + '/e/' + epNumber;
-}
-
+/* ---------- الحفظ في المتصفح ---------- */
 function rememberProgress(anime, seasonIdx, epNumber) {
   state.progress[anime.key] = { season: seasonIdx, episode: epNumber, at: Date.now() };
   store.set(KEY_PROGRESS, state.progress);
+}
+
+
+/* ---------- صفحة التحميل ---------- */
+function seasonHash(animeIdx, seasonIdx, suffix) {
+  return '#/a/' + animeIdx + '/s/' + seasonIdx + (suffix || '');
+}
+
+/* ينزّل عدة ملفات بالترتيب، بينها فاصل صغير حتى لا يمنعها المتصفح كلها */
+function downloadFiles(files) {
+  const list = (files || []).filter(f => f && f.drive_id);
+  list.forEach((f, i) => {
+    setTimeout(() => {
+      const a = document.createElement('a');
+      a.href = driveDownload(f.drive_id);
+      a.rel = 'noopener';
+      a.target = '_blank';
+      if (f.name) a.download = f.name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }, i * 160);
+  });
+  return list.length;
+}
+
+function trackFiles(track) { return track ? track.files.filter(f => f.drive_id) : []; }
+
+function renderDownload(a, route) {
+  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), Math.max(0, a.seasons.length - 1));
+  const season = a.seasons[seasonIdx];
+  if (!season) return;
+  const multi = a.seasons.length > 1;
+  const available = season.episodes.filter(e => e.hasSource).length;
+
+  const seasonsHTML = multi ? `
+    <div class="picker-label">الموسم</div>
+    <div class="segmented seasons" role="tablist" aria-label="المواسم">
+      ${a.seasons.map(s => `
+        <button class="seg${s.index === seasonIdx ? ' is-active' : ''}" type="button"
+                role="tab" aria-selected="${s.index === seasonIdx}" data-season-dl="${s.index}">
+          ${esc(s.name)} <em>${s.episodes.length}</em>
+        </button>`).join('')}
+    </div>` : '';
+
+  const rows = season.episodes.map(e => {
+    const best = bestTrackIndex(e.tracks);
+    const track = best >= 0 ? e.tracks[best] : null;
+    const chips = track
+      ? e.tracks.filter(t => t.available).map(t => `
+          <button class="chip" type="button" data-dl-track="${t === track ? best : e.tracks.indexOf(t)}" data-ep="${e.number}"
+                  title="تنزيل ${esc(t.quality)}${t.parts > 1 ? ' — ' + t.parts + ' أجزاء' : ''}">
+            ${esc(t.quality || 'الملف')}
+            ${t.parts > 1 ? `<span class="mult">×${t.parts}</span>` : ''}
+            ${t.size ? `<small>${esc(fmtSize(t.size))}</small>` : ''}
+          </button>`).join('')
+      : '<span class="dl-muted">غير متوفر بعد</span>';
+
+    return `
+      <tr>
+        <td class="dl-check-cell">
+          <label class="check">
+            <input type="checkbox" class="dl-check" data-ep="${e.number}" ${e.hasSource ? '' : 'disabled'}
+                   aria-label="اختر الحلقة ${esc(String(e.number))}">
+          </label>
+        </td>
+        <td class="dl-num">${esc(String(e.number))}</td>
+        <td><div class="dl-chips">${chips}</div></td>
+        <td class="dl-act">
+          <button class="btn${e.hasSource ? ' btn-primary' : ''}" type="button" data-dl-ep="${e.number}"
+                  ${e.hasSource ? '' : 'disabled'}>
+            ${e.hasSource ? 'تحميل' : '—'}
+          </button>
+        </td>
+      </tr>`;
+  }).join('');
+
+  $('#viewDownload').innerHTML = `
+    <a class="back" href="#/a/${a.index}/s/${seasonIdx}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      ${esc(a.title)}
+    </a>
+
+    <div class="dl-head">
+      <div>
+        <h1 class="dl-title">تحميل الحلقات</h1>
+        <p class="dl-sub"><strong>${esc(a.title)}</strong> · ${esc(season.name)} · ${esc(epLabel(season.episodes.length))}</p>
+      </div>
+    </div>
+
+    ${seasonsHTML}
+
+    <div class="dl-bar">
+      <label class="check">
+        <input type="checkbox" id="dlAll" aria-label="تحديد كل الحلقات المتاحة">
+        تحديد الكل
+      </label>
+      <button class="btn btn-primary" id="dlBulk" type="button" data-mode="season">تحميل الموسم كامل</button>
+      <span class="dl-sel" id="dlSel">${esc(epLabel(available))} متاحة</span>
+    </div>
+
+    <table class="dl-table">
+      <thead>
+        <tr>
+          <th class="dl-check-cell"></th>
+          <th>الحلقة</th>
+          <th>الجودات</th>
+          <th class="dl-act">إجراء</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+
+    <div class="dl-note">
+      ${ICON.warn}
+      <div>
+        الحلقة المقسّمة تنزل <strong>أجزاء منفصلة</strong>، مش ملف واحد.
+        بعد التنزيل حط ملف <code>join-parts.bat</code> (ويندوز) أو <code>join-parts.sh</code> (ماك ولينكس)
+        من مجلد <code>tools</code> في نفس مجلد الأجزاء وشغّله، وهو يلزقهم في ملف واحد بالترتيب.
+        لو المتصفح منع تنزيل أكثر من ملف، اسمح بذلك من أيقونة التنزيل في شريط العنوان.
+      </div>
+    </div>`;
+
+  updateBulk();
+}
+
+/* نص الزر الأساسي وحالته على حسب المحدد */
+function updateBulk() {
+  const btn = $('#dlBulk');
+  if (!btn) return;
+  const boxes = Array.from(document.querySelectorAll('.dl-check')).filter(b => !b.disabled);
+  const picked = boxes.filter(b => b.checked);
+  const all = boxes.length && picked.length === boxes.length;
+  const allBox = $('#dlAll');
+  if (allBox) {
+    allBox.checked = !!all;
+    allBox.indeterminate = picked.length > 0 && !all;
+    allBox.disabled = !boxes.length;
+  }
+  btn.textContent = picked.length ? 'تحميل المحدد (' + picked.length + ')' : 'تحميل الموسم كامل';
+  btn.dataset.mode = picked.length ? 'picked' : 'season';
+  btn.disabled = !boxes.length;
+  const sel = $('#dlSel');
+  if (sel) sel.textContent = picked.length
+    ? picked.length + ' من ' + boxes.length + ' محدد'
+    : epLabel(boxes.length) + ' متاحة';
+}
+
+/* كل ملفات الحلقات المطلوبة، بترتيب الحلقة ثم الجزء */
+function collectFiles(anime, season, episodeNumbers) {
+  const out = [];
+  const wanted = episodeNumbers ? new Set(episodeNumbers.map(Number)) : null;
+  season.episodes.forEach(e => {
+    if (wanted && !wanted.has(e.number)) return;
+    const best = bestTrackIndex(e.tracks);
+    if (best < 0) return;
+    out.push.apply(out, trackFiles(e.tracks[best]));
+  });
+  return out;
 }
 
 /* ---------- الرسم الكامل ---------- */
@@ -460,6 +719,7 @@ function render() {
   }
 
   const wasAnime = state.route.name === 'anime';
+  const wasAnimeIdx = state.route.animeIdx;
   state.route = route;
 
   const viewGrid = $('#viewGrid');
@@ -468,43 +728,57 @@ function render() {
   if (route.name === 'grid') {
     viewGrid.hidden = false;
     viewAnime.hidden = true;
+    viewAnime.innerHTML = '';
+    $('#viewDownload').hidden = true;
     renderGrid();
     document.title = 'مكتبة الأنمي';
     closePlayer();
-    window.scrollTo(0, 0);
+    if (wasAnime) window.scrollTo({ top: 0, behavior: 'auto' });
     return;
   }
 
   const anime = state.catalogue.anime[route.animeIdx];
   viewGrid.hidden = true;
+
+  if (route.view === 'download') {
+    viewAnime.hidden = true;
+    viewAnime.innerHTML = '';
+    $('#viewDownload').hidden = false;
+    renderDownload(anime, route);
+    document.title = 'تحميل ' + anime.title + ' — مكتبة الأنمي';
+    state.lastKey = null;
+    closePlayer();
+    if (!wasAnime || wasAnimeIdx !== route.animeIdx) window.scrollTo({ top: 0, behavior: 'auto' });
+    return;
+  }
+
   viewAnime.hidden = false;
+  $('#viewDownload').hidden = true;
   renderAnime(anime, route);
   document.title = anime.title + ' — مكتبة الأنمي';
-  if (!wasAnime) window.scrollTo(0, 0);
+  if (!wasAnime || wasAnimeIdx !== route.animeIdx) window.scrollTo({ top: 0, behavior: 'auto' });
 
   if (route.epNumber != null) {
-    const ctx = currentContext();
-    if (ctx) {
-      const sameEpisode = !$('#player').hidden && state.lastKey === anime.key + ':' + route.seasonIdx + ':' + route.epNumber;
-      state.lastKey = anime.key + ':' + route.seasonIdx + ':' + route.epNumber;
-      if (sameEpisode) { renderPlayer(); }
-      else {
-        openPlayer();
-        rememberProgress(anime, ctx.seasonIdx, route.epNumber);
-        renderAnime(anime, route);
-      }
-    } else {
-      closePlayer();
+    const key = anime.key + ':' + route.seasonIdx + ':' + route.epNumber;
+    const sameEpisode = !$('#player').hidden && state.lastKey === key;
+    state.lastKey = key;
+    if (sameEpisode) renderPlayer();
+    else {
+      openPlayer();
+      rememberProgress(anime, route.seasonIdx || 0, route.epNumber);
+      renderAnime(anime, parseHash());
+      renderContinue();
     }
   } else {
+    state.lastKey = null;
     closePlayer();
   }
 }
 
 /* ---------- الأحداث ---------- */
 function wireEvents() {
-  /* بحث */
   const search = $('#search');
+
   search.addEventListener('input', () => {
     state.query = search.value;
     $('#searchClear').hidden = !search.value;
@@ -514,21 +788,27 @@ function wireEvents() {
     search.value = ''; state.query = ''; $('#searchClear').hidden = true;
     renderGrid(); search.focus();
   });
-
-  /* ضغط على كارت */
-  $('#grid').addEventListener('click', e => {
-    const card = e.target.closest('.card');
-    if (!card) return;
-    go('#/a/' + card.dataset.i);
+  $('#emptyReset').addEventListener('click', () => {
+    search.value = ''; state.query = ''; $('#searchClear').hidden = true;
+    renderGrid(); search.focus();
   });
 
-  /* صفحة الأنمي */
+  $('#grid').addEventListener('click', e => {
+    const card = e.target.closest('.card');
+    if (card) go('#/a/' + card.dataset.i);
+  });
+
+  $('#continueRow').addEventListener('click', e => {
+    const card = e.target.closest('.continue-card');
+    if (card) go(episodeHash(card.dataset.i, card.dataset.s, card.dataset.e));
+  });
+
   $('#viewAnime').addEventListener('click', e => {
     const route = state.route;
 
     if (e.target.closest('[data-back]')) { go('#/'); return; }
 
-    const seasonBtn = e.target.closest('.season');
+    const seasonBtn = e.target.closest('[data-season]');
     if (seasonBtn) { go('#/a/' + route.animeIdx + '/s/' + seasonBtn.dataset.season); return; }
 
     const epBtn = e.target.closest('.ep');
@@ -537,43 +817,100 @@ function wireEvents() {
       return;
     }
 
-    const resumeBtn = e.target.closest('[data-resume]');
-    if (resumeBtn) {
+    if (e.target.closest('[data-resume]')) {
       const anime = state.catalogue.anime[route.animeIdx];
-      const p = state.progress[anime.key];
+      const p = progressOf(anime);
       if (p) go(episodeHash(route.animeIdx, p.season, p.episode));
     }
   });
 
-  /* المشغل */
   $('#player').addEventListener('click', e => {
-    if (e.target.closest('[data-close]') || e.target.closest('#playerClose')) { closePlayer(); return; }
+    if (e.target.closest('[data-close]') || e.target.closest('#playerClose')) {
+      const route = state.route;
+      go(route.name === 'anime' ? '#/a/' + route.animeIdx + '/s/' + (route.seasonIdx || 0) : '#/');
+      return;
+    }
+    if (e.target.closest('[data-play]')) { state.playing = true; state.forcePlay = false; renderPlayer(); return; }
+    if (e.target.closest('[data-force]')) { state.forcePlay = true; renderPlayer(); return; }
 
-    if (e.target.closest('[data-play]')) {
-      state.playing = true; state.forcePlay = false; renderPlayer(); return;
-    }
-    if (e.target.closest('[data-force]')) {
-      state.forcePlay = true; renderPlayer(); return;
-    }
-    const q = e.target.closest('.q');
+    const q = e.target.closest('[data-track]');
     if (q && !q.disabled) {
-      state.fileIdx = Number(q.dataset.file);
-      const file = currentContext().episode.files[state.fileIdx];
-      state.qualityPref = file && file.quality ? file.quality : state.qualityPref;
-      store.set(KEY_QUALITY, state.qualityPref);
+      state.trackIdx = Number(q.dataset.track);
+      state.partIdx = 0;
+      const track = currentContext().track;
+      if (track && track.quality) { state.qualityPref = track.quality; store.set(KEY_QUALITY, state.qualityPref); }
       state.playing = false; state.forcePlay = false;
       renderPlayer();
       return;
     }
+
     const nav = e.target.closest('#prevEp, #nextEp');
     if (nav && !nav.disabled && nav.dataset.ep) {
       const route = state.route;
       go(episodeHash(route.animeIdx, route.seasonIdx || 0, nav.dataset.ep));
       return;
     }
+
+    if (e.target.closest('#partPrev') || e.target.closest('#partNext')) {
+      const ctx = currentContext();
+      if (!ctx || !ctx.track || ctx.track.parts < 2) return;
+      const delta = e.target.closest('#partNext') ? 1 : -1;
+      const nextPart = Math.min(Math.max(state.partIdx + delta, 0), ctx.track.parts - 1);
+      if (nextPart === state.partIdx) return;
+      state.partIdx = nextPart;
+      state.playing = false; state.forcePlay = false;
+      renderPlayer();
+    }
   });
 
-  /* نسخ رابط الحلقة */
+  /* صفحة التحميل */
+  $('#viewDownload').addEventListener('click', e => {
+    const route = state.route;
+    const anime = state.catalogue && state.catalogue.anime[route.animeIdx];
+    if (!anime) return;
+    const season = anime.seasons[Math.min(Math.max(route.seasonIdx || 0, 0), anime.seasons.length - 1)];
+
+    const seasonBtn = e.target.closest('[data-season-dl]');
+    if (seasonBtn) { go(seasonHash(anime.index, seasonBtn.dataset.seasonDl, '/download')); return; }
+
+    const chip = e.target.closest('[data-dl-track]');
+    if (chip) {
+      const ep = season.episodes.find(x => x.number === Number(chip.dataset.ep));
+      const track = ep && ep.tracks[Number(chip.dataset.dlTrack)];
+      const n = downloadFiles(trackFiles(track));
+      if (n) toast('بدأ تنزيل ' + n + ' ملفًا');
+      return;
+    }
+
+    const rowBtn = e.target.closest('[data-dl-ep]');
+    if (rowBtn && !rowBtn.disabled) {
+      const files = collectFiles(anime, season, [rowBtn.dataset.dlEp]);
+      const n = downloadFiles(files);
+      toast(n > 1 ? 'بدأ تنزيل ' + n + ' أجزاء' : 'بدأ التنزيل');
+      return;
+    }
+
+    const bulk = e.target.closest('#dlBulk');
+    if (bulk && !bulk.disabled) {
+      const picked = Array.from(document.querySelectorAll('.dl-check'))
+        .filter(b => b.checked && !b.disabled).map(b => b.dataset.ep);
+      const files = bulk.dataset.mode === 'picked'
+        ? collectFiles(anime, season, picked)
+        : collectFiles(anime, season, null);
+      const n = downloadFiles(files);
+      toast('بدأ تنزيل ' + n + ' ملفًا — لو المتصفح منع بعضها اسمح بالتنزيلات المتعددة');
+    }
+  });
+
+  $('#viewDownload').addEventListener('change', e => {
+    if (e.target.id === 'dlAll') {
+      document.querySelectorAll('.dl-check').forEach(b => { if (!b.disabled) b.checked = e.target.checked; });
+      updateBulk();
+      return;
+    }
+    if (e.target.classList.contains('dl-check')) updateBulk();
+  });
+
   $('#copyLink').addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(location.href);
@@ -583,12 +920,26 @@ function wireEvents() {
     }
   });
 
-  /* مفاتيح */
   document.addEventListener('keydown', e => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement && document.activeElement.tagName);
     if (e.key === 'Escape' && !$('#player').hidden) {
       const route = state.route;
-      if (route.name === 'anime') go('#/a/' + route.animeIdx + '/s/' + (route.seasonIdx || 0));
-      else closePlayer();
+      go(route.name === 'anime' ? '#/a/' + route.animeIdx + '/s/' + (route.seasonIdx || 0) : '#/');
+      return;
+    }
+    if (e.key === '/' && !typing && $('#player').hidden) { e.preventDefault(); search.focus(); return; }
+    if (!$('#player').hidden && !typing && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+      const ctx = currentContext();
+      if (!ctx) return;
+      e.preventDefault();
+      if (ctx.track && ctx.track.parts > 1) {
+        const delta = e.key === 'ArrowLeft' ? 1 : -1;
+        const nextPart = Math.min(Math.max(state.partIdx + delta, 0), ctx.track.parts - 1);
+        if (nextPart !== state.partIdx) { state.partIdx = nextPart; state.playing = false; state.forcePlay = false; renderPlayer(); }
+        return;
+      }
+      const target = e.key === 'ArrowLeft' ? ctx.season.episodes[ctx.epIndex + 1] : ctx.season.episodes[ctx.epIndex - 1];
+      if (target) go(episodeHash(state.route.animeIdx, ctx.seasonIdx, target.number));
     }
   });
 
@@ -605,6 +956,15 @@ function toast(message) {
 }
 
 /* ---------- تحميل الكتالوج ---------- */
+function errorState(title, lines) {
+  $('#grid').innerHTML = `
+    <div class="state" style="grid-column:1/-1">
+      <span class="state-icon">${ICON.warn}</span>
+      <h3>${esc(title)}</h3>
+      ${lines.map(l => `<p>${l}</p>`).join('')}
+    </div>`;
+}
+
 async function load() {
   try {
     const res = await fetch(CATALOGUE_URL, { cache: 'no-store' });
@@ -620,16 +980,20 @@ async function load() {
 
     render();
   } catch (err) {
-    state.loadError = err;
     $('#brandMeta').textContent = 'تعذّر تحميل الكتالوج';
-    $('#grid').innerHTML = `
-      <div class="empty" style="grid-column:1/-1">
-        <strong>تعذّر قراءة catalogue.json</strong>
-        <p>الموقع يقرأ ملف الكتالوج عبر <code>fetch</code>، وكروم يمنع ذلك عند فتح الملف مباشرة من الجهاز (file://).</p>
-        <p>شغّل الموقع من خادم محلي (<code>python3 -m http.server</code>) أو من GitHub Pages.</p>
-      </div>`;
+    errorState('تعذّر قراءة catalogue.json', [
+      'الموقع يقرأ ملف الكتالوج عبر <code>fetch</code>، وكروم يمنع ذلك عند فتح الملف مباشرة من الجهاز.',
+      'شغّل الموقع من خادم محلي (<code>python3 -m http.server</code>) أو من GitHub Pages.'
+    ]);
   }
 }
 
 wireEvents();
 load();
+
+/* ---------- تثبيت الموقع على الجوال (PWA) ---------- */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* بدون كاش، الموقع يشتغل عادي */ });
+  });
+}

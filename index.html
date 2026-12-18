@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080a10">
+<meta name="theme-color" content="#0a0b11">
+<meta name="color-scheme" content="dark">
 <meta name="description" content="مكتبة أنمي ثابتة تعرض الحلقات مباشرة من جوجل درايف">
 <title>مكتبة الأنمي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مكتبة الأنمي">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,28 +30,49 @@
       </span>
     </a>
 
-    <div class="search">
+    <div class="search" role="search">
       <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path>
       </svg>
       <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false"
              placeholder="ابحث باسم الأنمي…" aria-label="ابحث باسم الأنمي">
-      <button class="search-clear" id="searchClear" type="button" hidden aria-label="مسح البحث">✕</button>
+      <button class="search-clear" id="searchClear" type="button" hidden aria-label="مسح البحث">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
     </div>
   </div>
 </header>
 
 <main id="main">
   <section id="viewGrid" class="view">
-    <div class="view-head">
-      <h2 class="view-title">كل الأنمي</h2>
-      <span class="view-count" id="resultCount"></span>
+
+    <section class="continue" id="continueSection" hidden aria-labelledby="continueTitle">
+      <div class="section-head">
+        <h2 class="section-title" id="continueTitle">أكمل من حيث توقفت</h2>
+      </div>
+      <div class="continue-row" id="continueRow"></div>
+    </section>
+
+    <div class="section-head view-head">
+      <h2 class="section-title" id="libraryTitle">كل الأنمي</h2>
+      <span class="section-count" id="resultCount"></span>
     </div>
+
     <div class="grid" id="grid"></div>
-    <p class="empty" id="gridEmpty" hidden>لا يوجد أنمي بهذا الاسم.</p>
+
+    <div class="state" id="gridEmpty" hidden>
+      <span class="state-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg>
+      </span>
+      <h3>لا يوجد أنمي بهذا الاسم</h3>
+      <p>جرّب كلمة أقصر أو الاسم بالإنجليزية.</p>
+      <button class="btn btn-primary" type="button" id="emptyReset">امسح البحث</button>
+    </div>
   </section>
 
   <section id="viewAnime" class="view" hidden></section>
+
+  <section id="viewDownload" class="view" hidden></section>
 </main>
 
 <footer class="foot">
@@ -54,30 +83,59 @@
 <!-- ============ player ============ -->
 <div class="player" id="player" hidden>
   <div class="player-backdrop" data-close="1"></div>
-  <div class="player-shell" role="dialog" aria-modal="true" aria-label="مشغل الحلقة">
+  <div class="player-shell" role="dialog" aria-modal="true" aria-label="مشغل الحلقة" tabindex="-1">
+
     <div class="player-top">
-      <button class="icon-btn" id="playerClose" type="button" aria-label="إغلاق المشغل">✕</button>
       <div class="player-heading">
         <strong id="playerTitle">—</strong>
         <span id="playerSub">—</span>
       </div>
-      <button class="icon-btn copy-btn" id="copyLink" type="button" aria-label="نسخ رابط الحلقة" title="نسخ رابط الحلقة">
-        <svg viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round">
-          <rect x="9" y="9" width="11" height="11" rx="2.5"></rect>
-          <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"></path>
-        </svg>
-      </button>
+      <div class="player-top-actions">
+        <button class="icon-btn" id="copyLink" type="button" aria-label="نسخ رابط الحلقة" title="نسخ رابط الحلقة">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="9" width="11" height="11" rx="2.5"></rect>
+            <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" id="playerClose" type="button" aria-label="إغلاق المشغل">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+      </div>
     </div>
 
     <div class="stage" id="stage"></div>
 
     <div class="player-foot">
-      <div class="qualities" id="qualities" aria-label="الجودات المتاحة"></div>
-      <div class="player-actions">
-        <a class="btn btn-primary" id="dlBtn" href="#" target="_blank" rel="noopener" hidden>تحميل</a>
-        <button class="btn" id="prevEp" type="button">الحلقة السابقة</button>
-        <button class="btn" id="nextEp" type="button">الحلقة التالية</button>
+      <div class="control-group">
+        <span class="control-label">الجودة</span>
+        <div class="segmented" id="qualities" role="group" aria-label="الجودات المتاحة"></div>
       </div>
+
+      <div class="part-control" id="partControl" hidden>
+        <span class="part-label" id="partLabel">الجزء 1 من 1</span>
+        <div class="part-nav">
+          <button class="icon-btn sm" id="partPrev" type="button" aria-label="الجزء السابق">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+          </button>
+          <button class="icon-btn sm" id="partNext" type="button" aria-label="الجزء التالي">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="player-actions">
+        <a class="btn" id="dlBtn" href="#" target="_blank" rel="noopener" hidden>تحميل</a>
+        <a class="btn btn-ghost" id="dlPageBtn" href="#/">صفحة التحميل</a>
+        <button class="btn" id="prevEp" type="button">السابقة</button>
+        <button class="btn btn-primary" id="nextEp" type="button">
+          <span id="nextEpLabel">التالية</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+        </button>
+      </div>
+
+      <p class="player-hint">
+        نزّلت أجزاء؟ ملف <a href="tools/join-parts.bat" download>join-parts.bat</a> في مجلد <code>tools</code> بيلزقهم في ملف واحد.
+      </p>
     </div>
   </div>
 </div>

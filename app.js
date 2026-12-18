@@ -490,12 +490,24 @@ function renderPlayer() {
     const stageVideo = stage.querySelector('#stageVideo');
     if (stageVideo) {
       stageVideo.addEventListener('ended', () => {
-        if (track && state.partIdx < track.parts - 1) {
-          state.partIdx += 1;
-          state.playing = true;
-          state.forcePlay = false;
-          renderPlayer();
-        }
+        if (!track || state.partIdx >= track.parts - 1) return;
+        const next = track.files[state.partIdx + 1];
+        if (!next || !next.drive_id) { return; }
+        state.partIdx += 1;
+        state.playing = true;
+        state.forcePlay = false;
+        /* نفس العنصر يكمل للجزء التالي، فلا يحتاج المستخدم نقرة */
+        stageVideo.src = proxied(next.drive_id);
+        const pr = stageVideo.play();
+        if (pr && pr.catch) pr.catch(() => {});
+        const sub = $('#playerSub');
+        if (sub) sub.textContent = season.name + ' · الحلقة ' + episode.number +
+          (track.parts > 1 ? ' · الجزء ' + (state.partIdx + 1) : '');
+        const lab = $('#partLabel');
+        if (lab) lab.textContent = 'الجزء ' + (state.partIdx + 1) + ' من ' + track.parts;
+        const prevB = $('#partPrev'), nextB = $('#partNext');
+        if (prevB) prevB.disabled = state.partIdx <= 0;
+        if (nextB) nextB.disabled = state.partIdx >= track.parts - 1;
       });
       stageVideo.addEventListener('error', () => {
         stage.innerHTML = `

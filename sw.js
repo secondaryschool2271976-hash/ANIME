@@ -4,7 +4,7 @@
    أما catalogue.json فيُجلب من الشبكة أولًا حتى لا تبقى النسخة قديمة.
    ============================================================= */
 
-const CACHE = 'anime-shell-v1';
+const CACHE = 'anime-shell-v2';
 const SHELL = [
   './',
   './index.html',
@@ -53,19 +53,17 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // بقية الملفات: الكاش أولًا، ثم الشبكة
+  // بقية الملفات: الشبكة أولًا حتى تصل التحديثات فورًا، والكاش احتياطي بدون نت
   event.respondWith(
-    caches.match(req).then(hit => {
+    fetch(req).then(res => {
+      if (res && res.ok && res.type === 'basic') {
+        const copy = res.clone();
+        caches.open(CACHE).then(cache => cache.put(req, copy));
+      }
+      return res;
+    }).catch(() => caches.match(req).then(hit => {
       if (hit) return hit;
-      return fetch(req).then(res => {
-        if (res && res.ok && res.type === 'basic') {
-          const copy = res.clone();
-          caches.open(CACHE).then(cache => cache.put(req, copy));
-        }
-        return res;
-      }).catch(() => {
-        if (req.mode === 'navigate') return caches.match('./index.html');
-      });
-    })
+      if (req.mode === 'navigate') return caches.match('./index.html');
+    }))
   );
 });

@@ -609,3 +609,46 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
   .dl-act .btn{height:38px;padding:0 12px}
   .dl-note{font-size:var(--fs-2xs);padding:11px 12px}
 }
+
+/* ===================== download manager hint + raw links ===================== */
+.dl-tip{
+  display:flex;gap:9px;align-items:flex-start;margin:0 0 6px;
+  background:var(--accent-soft);border:1px solid rgba(242,86,111,.22);
+  border-radius:var(--radius-m);padding:11px 13px;
+  font-size:var(--fs-xs);color:#f2dee1;line-height:1.85;
+}
+.dl-tip svg{width:16px;height:16px;flex:0 0 auto;margin-top:5px;fill:none;stroke:var(--accent);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dl-tip strong{color:#fff;font-weight:700}
+
+.dl-links{margin-top:22px}
+.dl-links-head h2{font-size:var(--fs-lg);font-weight:700}
+.dl-links-head p{font-size:var(--fs-xs);color:var(--muted);margin-top:4px}
+.dl-links-body{
+  margin-top:12px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px;
+}
+.dl-link-row{
+  display:flex;gap:10px;align-items:flex-start;padding:9px 11px;
+  border:1px solid var(--line);border-radius:10px;background:var(--surface);
+}
+.dl-link-ep{
+  flex:0 0 auto;min-width:26px;text-align:center;
+  font-size:var(--fs-2xs);font-weight:700;color:var(--text-2);
+  background:var(--surface-2);border:1px solid var(--line);border-radius:7px;
+  padding:2px 7px;font-variant-numeric:tabular-nums;line-height:1.8;
+}
+.dl-link-items{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.dl-link{
+  font-size:var(--fs-2xs);color:var(--text-2);text-decoration:none;line-height:1.8;
+  border:1px solid var(--line);background:var(--bg-2);border-radius:7px;padding:3px 9px;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.dl-link:hover{color:#fff;border-color:rgba(242,86,111,.45);background:var(--accent-soft)}
+.dl-link small{color:var(--dim);font-size:.62rem}
+
+@media (max-width:720px){
+  .dl-tip{font-size:var(--fs-2xs);padding:10px 11px}
+  .dl-link-row{padding:8px 10px;gap:9px}
+  .dl-links-body{grid-template-columns:1fr}
+  .dl-link{padding:3px 8px}
+}

@@ -624,6 +624,24 @@ function renderDownload(a, route) {
       </tr>`;
   }).join('');
 
+  /* روابط مباشرة لكل جزء: يلتقطها مدير التنزيل كلها مرة واحدة */
+  const linkRows = season.episodes.map(e => {
+    const items = [];
+    e.tracks.forEach(t => {
+      t.files.forEach(f => {
+        if (!f.drive_id) return;
+        const label = t.parts > 1
+          ? `${t.quality || 'ملف'} · جزء ${f.part}`
+          : (t.quality || 'ملف');
+        items.push(`<a class="dl-link" href="${esc(driveDownload(f.drive_id))}" target="_blank" rel="noopener">${esc(label)}${t.parts === 1 && f.size ? ` <small>${esc(fmtSize(f.size))}</small>` : ''}</a>`);
+      });
+    });
+    return `<div class="dl-link-row">
+      <span class="dl-link-ep">${esc(String(e.number))}</span>
+      <div class="dl-link-items">${items.length ? items.join('') : '<span class="dl-muted">غير متوفر بعد</span>'}</div>
+    </div>`;
+  }).join('');
+
   $('#viewDownload').innerHTML = `
     <a class="back" href="#/a/${a.index}/s/${seasonIdx}">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
@@ -636,6 +654,11 @@ function renderDownload(a, route) {
         <p class="dl-sub"><strong>${esc(a.title)}</strong> · ${esc(season.name)} · ${esc(epLabel(season.episodes.length))}</p>
       </div>
     </div>
+
+    <p class="dl-tip">
+      ${ICON.warn}
+      <span>للتنزيل دفعة واحدة على أندرويد: افتح الصفحة في متصفح فيه مدير تنزيل (<strong>1DM</strong> أو <strong>ADM</strong>) واستخدم «التقاط كل الروابط» — كل جزء في الصفحة رابط مباشر.</span>
+    </p>
 
     ${seasonsHTML}
 
@@ -659,6 +682,14 @@ function renderDownload(a, route) {
       </thead>
       <tbody>${rows}</tbody>
     </table>
+
+    <section class="dl-links" aria-labelledby="dlLinksTitle">
+      <div class="dl-links-head">
+        <h2 id="dlLinksTitle">روابط مباشرة لكل الأجزاء</h2>
+        <p>كل رابط هنا ملف واحد على درايف — التقطها كلها بمدير التنزيل ونزّلها مرة واحدة.</p>
+      </div>
+      <div class="dl-links-body">${linkRows}</div>
+    </section>
 
     <div class="dl-note">
       ${ICON.warn}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080a10">
+<meta name="description" content="مكتبة أنمي ثابتة تعرض الحلقات مباشرة من جوجل درايف">
+<title>مكتبة الأنمي</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/" aria-label="الرجوع إلى كل الأنمي">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 7.3v9.4l7.6-4.7z"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>مكتبة الأنمي</strong>
+        <small id="brandMeta">جارٍ التحميل…</small>
+      </span>
+    </a>
+
+    <div class="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path>
+      </svg>
+      <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+             placeholder="ابحث باسم الأنمي…" aria-label="ابحث باسم الأنمي">
+      <button class="search-clear" id="searchClear" type="button" hidden aria-label="مسح البحث">✕</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section id="viewGrid" class="view">
+    <div class="view-head">
+      <h2 class="view-title">كل الأنمي</h2>
+      <span class="view-count" id="resultCount"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="gridEmpty" hidden>لا يوجد أنمي بهذا الاسم.</p>
+  </section>
+
+  <section id="viewAnime" class="view" hidden></section>
+</main>
+
+<footer class="foot">
+  <span>الحلقات مستضافة على جوجل درايف</span>
+  <span id="footUpdated"></span>
+</footer>
+
+<!-- ============ player ============ -->
+<div class="player" id="player" hidden>
+  <div class="player-backdrop" data-close="1"></div>
+  <div class="player-shell" role="dialog" aria-modal="true" aria-label="مشغل الحلقة">
+    <div class="player-top">
+      <button class="icon-btn" id="playerClose" type="button" aria-label="إغلاق المشغل">✕</button>
+      <div class="player-heading">
+        <strong id="playerTitle">—</strong>
+        <span id="playerSub">—</span>
+      </div>
+      <button class="icon-btn copy-btn" id="copyLink" type="button" aria-label="نسخ رابط الحلقة" title="نسخ رابط الحلقة">
+        <svg viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round">
+          <rect x="9" y="9" width="11" height="11" rx="2.5"></rect>
+          <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="stage" id="stage"></div>
+
+    <div class="player-foot">
+      <div class="qualities" id="qualities" aria-label="الجودات المتاحة"></div>
+      <div class="player-actions">
+        <a class="btn btn-primary" id="dlBtn" href="#" target="_blank" rel="noopener" hidden>تحميل</a>
+        <button class="btn" id="prevEp" type="button">الحلقة السابقة</button>
+        <button class="btn" id="nextEp" type="button">الحلقة التالية</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

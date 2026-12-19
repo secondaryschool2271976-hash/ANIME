@@ -653,3 +653,38 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
   .dl-links-body{grid-template-columns:1fr}
   .dl-link{padding:3px 8px}
 }
+
+/* ---------- تحميل الحلقة كاملة (ضم الأجزاء) ---------- */
+.btn-join{
+  border-color:rgba(242,86,111,.5);
+  background:var(--accent-soft);
+  color:#fff;
+  font-weight:700;
+}
+.btn-join:hover:not(:disabled){background:rgba(242,86,111,.22);border-color:var(--accent)}
+.btn-join::before{
+  content:"";
+  width:13px;height:13px;flex:none;
+  background:currentColor;
+  -webkit-mask:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v10'/%3E%3Cpath d='M8 10.5l4 4 4-4'/%3E%3Cpath d='M5 19h14'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v10'/%3E%3Cpath d='M8 10.5l4 4 4-4'/%3E%3Cpath d='M5 19h14'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+
+.join-panel{
+  margin:12px 0 2px;
+  padding:11px 13px;
+  border-radius:var(--radius-m);
+  border:1px solid var(--line-2);
+  background:var(--surface-2);
+}
+.join-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.join-text{font-size:var(--fs-sm);color:var(--text-2);line-height:1.5}
+.join-bar{
+  margin-top:9px;height:6px;border-radius:999px;
+  background:rgba(255,255,255,.09);overflow:hidden;
+}
+.join-bar > i{
+  display:block;height:100%;width:0;border-radius:999px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  transition:width .25s ease;
+}

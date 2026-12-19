@@ -9,6 +9,7 @@ const SHELL = [
   './',
   './index.html',
   './app.js',
+  './join.js',
   './styles.css',
   './manifest.json',
   './icons/icon-192.png',
@@ -38,6 +39,20 @@ self.addEventListener('fetch', event => {
 
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;   // درايف وجوجل فونتس برّه الكاش
+
+  // ملفات مشغّل الضم (ffmpeg): الكاش أولًا، فهي كبيرة وثابتة ما بتتغيرش
+  if (/\/ffmpeg\//.test(url.pathname)) {
+    event.respondWith(
+      caches.match(req).then(hit => hit || fetch(req).then(res => {
+        if (res && res.ok && res.type === 'basic') {
+          const copy = res.clone();
+          caches.open(CACHE).then(cache => cache.put(req, copy));
+        }
+        return res;
+      }))
+    );
+    return;
+  }
 
   // الكتالوج: الشبكة أولًا، والكاش احتياطي عند انقطاع النت
   if (/\/catalogue\.json$/.test(url.pathname)) {

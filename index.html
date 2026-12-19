@@ -124,6 +124,7 @@
       </div>
 
       <div class="player-actions">
+        <button class="btn btn-join" id="dlFull" type="button" hidden>تحميل الحلقة كاملة</button>
         <a class="btn" id="dlBtn" href="#" target="_blank" rel="noopener" hidden>تحميل</a>
         <a class="btn btn-ghost" id="dlPageBtn" href="#/">صفحة التحميل</a>
         <button class="btn" id="prevEp" type="button">السابقة</button>
@@ -133,8 +134,19 @@
         </button>
       </div>
 
+      <div class="join-panel" id="joinPanel" hidden>
+        <div class="join-head">
+          <span class="join-text" id="joinText">…</span>
+          <button class="btn btn-ghost sm" id="joinCancel" type="button">إلغاء</button>
+        </div>
+        <div class="join-bar" id="joinBarWrap" role="progressbar" aria-label="نسبة الضم" aria-valuemin="0" aria-valuemax="100">
+          <i id="joinBar"></i>
+        </div>
+      </div>
+
       <p class="player-hint">
-        نزّلت أجزاء؟ ملف <a href="tools/join-parts.bat" download>join-parts.bat</a> في مجلد <code>tools</code> بيلزقهم في ملف واحد.
+        «تحميل الحلقة كاملة» بيضم الأجزاء في ملف واحد جوه المتصفح. الأجزاء لوحدها زي ما هي،
+        وملف <a href="tools/join-parts.bat" download>join-parts.bat</a> في مجلد <code>tools</code> بيلزقهم على الكمبيوتر.
       </p>
     </div>
   </div>
@@ -142,6 +154,7 @@
 
 <div class="toast" id="toast" hidden></div>
 
+<script src="join.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

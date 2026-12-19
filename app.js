@@ -442,6 +442,7 @@ function closePlayer() {
   document.body.style.overflow = '';
   state.playing = false;
   state.forcePlay = false;
+  if (joinRun) joinRun.abort();
 }
 
 function renderPlayer() {
@@ -553,6 +554,15 @@ function renderPlayer() {
     partBox.hidden = true;
   }
 
+  /* --- تحميل الحلقة كاملة (ضم الأجزاء) --- */
+  const full = $('#dlFull');
+  if (full) {
+    const joinable = !!(track && track.files && track.files.length > 1 &&
+      track.files.every(f => f && f.drive_id));
+    full.hidden = !joinable;
+    full.disabled = !joinable;
+  }
+
   /* --- تحميل وتنقل --- */
   const dl = $('#dlBtn');
   if (file && file.drive_id) {
@@ -573,6 +583,76 @@ function renderPlayer() {
   $('#dlPageBtn').href = seasonHash(anime.index, ctx.seasonIdx, '/download');
   $('#nextEpLabel').textContent = next ? 'الحلقة ' + next.number : 'النهاية';
   nextBtn.setAttribute('aria-label', next ? 'الحلقة التالية: ' + next.number : 'لا توجد حلقة تالية');
+}
+
+/* ---------- تحميل الحلقة كاملة ---------- */
+let joinRun = null;
+
+function episodeFileName(anime, season, episode, quality) {
+  const clean = v => String(v == null ? '' : v).replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const seasonNum = (String((season && season.name) || '').match(/\d+/) || [String(((season && season.index) || 0) + 1)])[0];
+  const epNum = String((episode && episode.number) || 1).padStart(2, '0');
+  return clean(anime.title) + ' - S' + seasonNum + 'E' + epNum + ' - ' + clean(quality || 'video') + '.mp4';
+}
+
+function startFullDownload() {
+  const ctx = currentContext();
+  if (!ctx || !ctx.track || joinRun) return;
+  const { anime, season, episode, track } = ctx;
+  const files = track.files.filter(f => f && f.drive_id);
+  if (files.length < 2) return;
+  if (!(window.AnimeJoin && window.AnimeJoin.supported())) {
+    toast('ضم الأجزاء مش مدعوم في المتصفح ده');
+    return;
+  }
+
+  const panel = $('#joinPanel');
+  const text = $('#joinText');
+  const bar = $('#joinBar');
+  const wrap = $('#joinBarWrap');
+  const cancel = $('#joinCancel');
+  const ctrl = new AbortController();
+  joinRun = ctrl;
+
+  const paint = (msg, pct) => {
+    if (text) text.textContent = msg;
+    const p = Math.max(0, Math.min(100, Math.round(pct || 0)));
+    if (bar) bar.style.width = p + '%';
+    if (wrap) wrap.setAttribute('aria-valuenow', String(p));
+  };
+
+  panel.hidden = false;
+  cancel.hidden = false;
+  paint('بنحضّر مشغّل الضم…', 0);
+
+  window.AnimeJoin.join({
+    parts: files.map(f => ({ url: proxied(f.drive_id), size: f.size || 0 })),
+    filename: episodeFileName(anime, season, episode, track.quality),
+    signal: ctrl.signal,
+    report: (phase, info) => {
+      if (phase === 'engine') paint('بنحمّل مشغّل الضم (بيتحمّل مرة واحدة بس)…', 2);
+      else if (phase === 'engine-core') paint('بنحمّل مشغّل الضم… أول مرة بس، بعدها بيبقى جاهز', 6);
+      else if (phase === 'fetch' && info) {
+        const done = info.percent || 0;
+        paint('بننزّل الجزء ' + (info.index + 1) + ' من ' + info.count + ' · ' + done + '%',
+          6 + done * 0.84);
+      } else if (phase === 'join') paint('بنضم الأجزاء في ملف واحد…', 94);
+      else if (phase === 'read') paint('بنجهّز الملف…', 98);
+    }
+  }).then(res => {
+    paint('خلص — ملف واحد ' + fmtSize(res.bytes) + '، بينزل دلوقتي', 100);
+    cancel.hidden = true;
+    toast('الحلقة كاملة جاهزة: ' + fmtSize(res.bytes));
+    setTimeout(() => { if (panel && !joinRun) panel.hidden = true; }, 15000);
+  }).catch(err => {
+    cancel.hidden = true;
+    if (err && err.name === 'AbortError') {
+      paint('اتلغى. مفيش حاجة اتحملت.', 0);
+    } else {
+      paint('مقدرتش أضم الأجزاء (' + ((err && err.message) || 'خطأ') + '). جرّب تحميل الأجزاء واحدة واحدة.', 0);
+    }
+    setTimeout(() => { if (panel && !joinRun) panel.hidden = true; }, 15000);
+  }).then(() => { joinRun = null; });
 }
 
 /* ---------- الحفظ في المتصفح ---------- */
@@ -895,6 +975,12 @@ function wireEvents() {
     }
     if (e.target.closest('[data-play]')) { state.playing = true; state.forcePlay = false; renderPlayer(); return; }
     if (e.target.closest('[data-force]')) { state.forcePlay = true; renderPlayer(); return; }
+
+    if (e.target.closest('#dlFull')) { startFullDownload(); return; }
+    if (e.target.closest('#joinCancel')) {
+      if (joinRun) joinRun.abort();
+      return;
+    }
 
     const q = e.target.closest('[data-track]');
     if (q && !q.disabled) {

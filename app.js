@@ -7,6 +7,10 @@
    ============================================================= */
 
 const CATALOGUE_URL = 'catalogue.json';
+/* الكتالوج الحيّ في درايف: بيتحدّث من غير أي نشر للموقع */
+const CATALOGUE_DRIVE_ID = '1HrCafkSa8hxloNTqvAkFtl5HJhEEvpcI';
+const KEY_CATALOGUE = 'anime-library:catalogue:v1';
+const REMOTE_TIMEOUT_MS = 12000;
 
 /* ---------- روابط درايف ---------- */
 const drivePreview  = id => 'https://drive.google.com/file/d/' + encodeURIComponent(id) + '/preview';
@@ -114,7 +118,9 @@ const state = {
   forcePlay: false,
   lastKey: null,
   progress: store.get(KEY_PROGRESS, {}),
-  qualityPref: store.get(KEY_QUALITY, null)
+  qualityPref: store.get(KEY_QUALITY, null),
+  catalogueSig: null,
+  pendingCatalogue: null
 };
 
 /* ---------- تطبيع الكتالوج ---------- */
@@ -205,6 +211,56 @@ function normalizeCatalogue(raw) {
   });
 
   return { updated: raw && raw.updated ? String(raw.updated) : '', anime };
+}
+
+/* ---------- كتالوج المكتبة الحيّ (شكل درايف) ---------- */
+function partsOfEpisode(ep) {
+  const out = [];
+  const q = ep && ep.qualities;
+  if (!q || typeof q !== 'object') return out;
+  Object.keys(q).forEach(quality => {
+    const block = q[quality];
+    const parts = block && Array.isArray(block.parts) ? block.parts : [];
+    parts.forEach(p => {
+      if (!p || !p.drive_file_id) return;
+      out.push({
+        quality: String(quality),
+        drive_id: String(p.drive_file_id),
+        name: String(p.file_name || ''),
+        size: Number(p.byte_size) || 0
+      });
+    });
+  });
+  return out;
+}
+
+function mapRemoteCatalogue(raw) {
+  const titles = raw && Array.isArray(raw.titles) ? raw.titles : null;
+  if (!titles || !titles.length) return null;
+
+  const anime = titles.map(t => {
+    const poster = t.poster && t.poster.uploaded && t.poster.drive_file_id
+      ? String(t.poster.drive_file_id)
+      : String(t.poster_url || '');
+    const seasons = (Array.isArray(t.seasons) ? t.seasons : []).map((s, si) => ({
+      name: String(s.name || ('الموسم ' + (si + 1))),
+      episodes: (Array.isArray(s.episodes) ? s.episodes : []).map(e => ({
+        number: Number(e.number) || 0,
+        files: partsOfEpisode(e)
+      }))
+    }));
+    return {
+      title: String(t.title || ''),
+      alt: t.slug ? [String(t.slug).replace(/-+/g, ' ')] : [],
+      poster: poster,
+      seasons: seasons
+    };
+  }).filter(a => a.title);
+
+  if (!anime.length) return null;
+  /* fmtDate بيقرأ YYYY-MM-DD، فبناخد التاريخ من غير الوقت */
+  const stamp = raw.generated_at ? String(raw.generated_at).slice(0, 10) : '';
+  return { updated: stamp, anime: anime };
 }
 
 /* ---------- اختيار أفضل جودة ---------- */
@@ -443,6 +499,13 @@ function closePlayer() {
   state.playing = false;
   state.forcePlay = false;
   if (joinRun) joinRun.abort();
+  if (state.pendingCatalogue) {
+    setTimeout(() => {
+      if (!$('#player').hidden || !state.pendingCatalogue) return;
+      const y = window.scrollY;
+      if (applyPendingCatalogue()) { render(); window.scrollTo(0, y); }
+    }, 0);
+  }
 }
 
 function renderPlayer() {
@@ -853,6 +916,7 @@ function collectFiles(anime, season, episodeNumbers) {
 
 /* ---------- الرسم الكامل ---------- */
 function render() {
+  if (state.pendingCatalogue && $('#player').hidden) applyPendingCatalogue();
   if (!state.catalogue) return;
 
   const route = parseHash();
@@ -1092,7 +1156,10 @@ function wireEvents() {
     }
   });
 
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', () => {
+    if ($('#player').hidden) applyPendingCatalogue();
+    render();
+  });
 }
 
 let toastTimer = null;
@@ -1114,27 +1181,101 @@ function errorState(title, lines) {
     </div>`;
 }
 
+function applyCatalogue(raw) {
+  state.catalogue = normalizeCatalogue(raw);
+  const a = state.catalogue.anime;
+  const total = a.reduce((s, x) => s + x.totalEpisodes, 0);
+  $('#brandMeta').textContent = titleLabel(a.length) + ' · ' + epLabel(total);
+  $('#footUpdated').textContent = state.catalogue.updated
+    ? 'آخر تحديث: ' + fmtDate(state.catalogue.updated) : '';
+}
+
+/* بنجيب النسخة الحيّة من درايف عبر الوسيط. أي فشل = null، ومن غير أي رسالة للمستخدم */
+async function fetchRemoteCatalogue() {
+  if (!CATALOGUE_DRIVE_ID) return null;
+  const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), REMOTE_TIMEOUT_MS) : null;
+  try {
+    const res = await fetch(proxied(CATALOGUE_DRIVE_ID), {
+      cache: 'no-store',
+      signal: ctrl ? ctrl.signal : undefined
+    });
+    if (!res.ok) return null;
+    return mapRemoteCatalogue(await res.json());
+  } catch (e) {
+    return null;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
+let refreshing = null;
+function refreshCatalogue() {
+  if (refreshing) return refreshing;
+  refreshing = (async () => {
+    const mapped = await fetchRemoteCatalogue();
+    if (!mapped) return false;
+    const sig = JSON.stringify(mapped);
+    if (sig === state.catalogueSig) return false;
+    store.set(KEY_CATALOGUE, mapped);
+    state.catalogueSig = sig;
+    state.pendingCatalogue = mapped;
+    /* لو المستخدم بيتفرج، التحديث يستنى لحد ما يقفل المشغل */
+    if ($('#player').hidden) {
+      const y = window.scrollY;
+      if (applyPendingCatalogue()) { render(); window.scrollTo(0, y); }
+    }
+    return true;
+  })();
+  const done = () => { refreshing = null; };
+  refreshing.then(done, done);
+  return refreshing;
+}
+
+function applyPendingCatalogue() {
+  if (!state.pendingCatalogue) return false;
+  const next = state.pendingCatalogue;
+  state.pendingCatalogue = null;
+  applyCatalogue(next);
+  return true;
+}
+
 async function load() {
+  /* 1) أول رسم فورًا: آخر نسخة حيّة محفوظة، وإلا الملف المدمج مع الموقع */
+  const cached = store.get(KEY_CATALOGUE, null);
+  if (cached && Array.isArray(cached.anime) && cached.anime.length) {
+    state.catalogueSig = JSON.stringify(cached);
+    applyCatalogue(cached);
+    render();
+    refreshCatalogue();
+    return;
+  }
+
   try {
     const res = await fetch(CATALOGUE_URL, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    const raw = await res.json();
-    state.catalogue = normalizeCatalogue(raw);
-
-    const a = state.catalogue.anime;
-    const total = a.reduce((s, x) => s + x.totalEpisodes, 0);
-    $('#brandMeta').textContent = titleLabel(a.length) + ' · ' + epLabel(total);
-    $('#footUpdated').textContent = state.catalogue.updated
-      ? 'آخر تحديث: ' + fmtDate(state.catalogue.updated) : '';
-
+    applyCatalogue(await res.json());
     render();
   } catch (err) {
+    /* الملف المدمج مش متاح (فتح مباشر من الجهاز مثلًا) — بنجرّب النسخة الحيّة قبل ما نعلن خطأ */
+    const mapped = await fetchRemoteCatalogue();
+    if (mapped) {
+      state.catalogueSig = JSON.stringify(mapped);
+      store.set(KEY_CATALOGUE, mapped);
+      applyCatalogue(mapped);
+      render();
+      return;
+    }
     $('#brandMeta').textContent = 'تعذّر تحميل الكتالوج';
     errorState('تعذّر قراءة catalogue.json', [
       'الموقع يقرأ ملف الكتالوج عبر <code>fetch</code>، وكروم يمنع ذلك عند فتح الملف مباشرة من الجهاز.',
       'شغّل الموقع من خادم محلي (<code>python3 -m http.server</code>) أو من GitHub Pages.'
     ]);
+    return;
   }
+
+  /* 2) بعد الرسم: تحديث صامت من درايف */
+  refreshCatalogue();
 }
 
 wireEvents();

@@ -805,6 +805,7 @@ function paintSeasonRun(force) {
     panel.hidden = true;
     return;
   }
+  panel.hidden = false;
   const now = Date.now();
   if (!force && now - seasonPaintAt < 180) return;
   seasonPaintAt = now;
@@ -958,6 +959,14 @@ function startSeasonDownload() {
     peakHeap: 0
   };
   seasonRun = run;
+
+  /* أول ما يبدأ، نوصّل اللوحة للشاشة عشان يشوف التقدم والإلغاء */
+  setTimeout(() => {
+    const panel = $('#seasonRun');
+    if (panel && !panel.hidden && panel.scrollIntoView) {
+      panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+  }, 60);
 
   /* قياس بسيط للذاكرة: أعلى قيمة heap أثناء التشغيل */
   const memTimer = setInterval(() => {

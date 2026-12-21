@@ -448,6 +448,9 @@ function renderAnime(a, route) {
           <h3>${esc(season.name)}</h3>
           <span class="episodes-meta">
             <span>${available} من ${season.episodes.length} متاح</span>
+            <button class="btn btn-join sm" type="button" id="dlSeasonFull"
+                    aria-label="تحميل الموسم كامل — ملف واحد لكل حلقة"
+                    ${available ? '' : 'disabled'}>تحميل الموسم كامل</button>
             <a class="btn btn-ghost" href="#/a/${a.index}/s/${seasonIdx}/download">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10"></path><path d="M8 11l4 4 4-4"></path><path d="M5 19h14"></path></svg>
               تحميل
@@ -455,8 +458,20 @@ function renderAnime(a, route) {
           </span>
         </div>
         <div class="episodes">${episodesHTML}</div>
+
+        <div class="season-run" id="seasonRun" hidden>
+          <div class="join-head">
+            <span class="join-text" id="seasonText">…</span>
+            <button class="btn btn-ghost sm" id="seasonCancel" type="button">إلغاء</button>
+          </div>
+          <div class="join-bar" id="seasonBarWrap" role="progressbar" aria-label="نسبة تحميل الموسم"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="seasonBar"></i></div>
+          <ul class="season-list" id="seasonList" hidden></ul>
+        </div>
       </div>
     </div>`;
+
+  paintSeasonRun(true);
 }
 
 /* ---------- المشغل ---------- */
@@ -717,6 +732,283 @@ function startFullDownload() {
     setTimeout(() => { if (panel && !joinRun) panel.hidden = true; }, 15000);
   }).then(() => { joinRun = null; });
 }
+
+/* ---------- تحميل الموسم كامل: ملف واحد لكل حلقة ----------
+   نفس ضم الحلقة الواحدة، بس حلقة ورا حلقة: كل حلقة تتحفظ لوحدها
+   وبعدين المشغّل بيتقفل عشان ذاكرته تتحرر قبل اللي بعدها. */
+let seasonRun = null;
+let seasonPaintAt = 0;
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function fmtClock(seconds) {
+  const total = Math.max(0, Math.round(Number(seconds) || 0));
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = String(total % 60).padStart(2, '0');
+  return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + s;
+}
+
+/* مدة الملف من البلوب نفسه — ميتاداتا بس، من غير تشغيل */
+function probeDuration(blob) {
+  return new Promise(resolve => {
+    if (!blob || !blob.size) return resolve(0);
+    const url = URL.createObjectURL(blob);
+    const video = document.createElement('video');
+    let done = false;
+    const finish = value => {
+      if (done) return;
+      done = true;
+      URL.revokeObjectURL(url);
+      video.removeAttribute('src');
+      resolve(Number(value) || 0);
+    };
+    video.preload = 'metadata';
+    video.muted = true;
+    video.onloadedmetadata = () => finish(isFinite(video.duration) ? video.duration : 0);
+    video.onerror = () => finish(0);
+    setTimeout(() => finish(0), 10000);
+    video.src = url;
+  });
+}
+
+function seasonContext() {
+  const route = state.route;
+  if (route.name !== 'anime' || !state.catalogue) return null;
+  const anime = state.catalogue.anime[route.animeIdx];
+  if (!anime) return null;
+  const seasonIdx = Math.min(Math.max(route.seasonIdx || 0, 0), Math.max(0, anime.seasons.length - 1));
+  const season = anime.seasons[seasonIdx];
+  if (!season) return null;
+  return { anime, season, seasonIdx, key: anime.key + ':' + seasonIdx };
+}
+
+/* الحلقات اللي ليها أجزاء، بالجودة المختارة (أو أعلى جودة متاحة للحلقة) */
+function seasonPlan(season) {
+  const plan = [];
+  season.episodes.forEach(ep => {
+    const best = bestTrackIndex(ep.tracks);
+    const track = best >= 0 ? ep.tracks[best] : null;
+    const files = track ? track.files.filter(f => f && f.drive_id) : [];
+    if (!track || !files.length) return;
+    plan.push({ episode: ep, track, files, bytes: files.reduce((s, f) => s + (f.size || 0), 0) });
+  });
+  return plan;
+}
+
+function paintSeasonRun(force) {
+  const panel = $('#seasonRun');
+  if (!panel) return;
+  const run = seasonRun;
+  if (!run || !state.catalogue || !state.catalogue.anime[state.route.animeIdx] ||
+      seasonContext() === null || seasonContext().key !== run.key) {
+    panel.hidden = true;
+    return;
+  }
+  const now = Date.now();
+  if (!force && now - seasonPaintAt < 180) return;
+  seasonPaintAt = now;
+
+  const text = $('#seasonText');
+  const bar = $('#seasonBar');
+  const wrap = $('#seasonBarWrap');
+  const cancel = $('#seasonCancel');
+  const list = $('#seasonList');
+  const btn = $('#dlSeasonFull');
+  if (btn) {
+    btn.disabled = !run.finished;
+    btn.textContent = run.finished ? 'تحميل الموسم كامل' : 'بيتحمّل…';
+  }
+
+  const cur = run.current;
+  const label = 'الحلقة ' + Math.min(run.done + 1, run.total) + ' من ' + run.total;
+  let message = label;
+  let percent = 0;
+
+  if (run.stage === 'engine') {
+    message = label + ' · بنحضّر مشغّل الضم…';
+    percent = ((run.done + 0.02) / run.total) * 100;
+  } else if (run.stage === 'fetch' && cur) {
+    message = label + ' · بننزّل الجزء ' + (cur.partIndex + 1) + ' من ' + cur.parts +
+      ' · ' + (cur.percent || 0) + '%';
+    percent = ((run.done + 0.02 + (cur.percent || 0) / 100 * 0.86) / run.total) * 100;
+  } else if (run.stage === 'join' && cur) {
+    message = label + ' · بنضم ' + cur.parts + ' أجزاء في ملف واحد…';
+    percent = ((run.done + 0.9) / run.total) * 100;
+  } else if (run.stage === 'read') {
+    message = label + ' · بنجهّز الملف…';
+    percent = ((run.done + 0.96) / run.total) * 100;
+  } else if (run.stage === 'between') {
+    message = 'خلصت الحلقة ' + run.done + ' من ' + run.total + ' · بنكمّل…';
+    percent = (run.done / run.total) * 100;
+  } else if (run.stage === 'done') {
+    const bytes = run.items.reduce((s, x) => s + (x.bytes || 0), 0);
+    const mins = Math.max(1, Math.round((run.endedAt - run.startedAt) / 60000));
+    message = 'خلص الموسم كامل · ' + run.items.length + ' ملف · ' + fmtSize(bytes) +
+      ' · ' + mins + ' دقيقة' +
+      (run.skipped ? ' · ' + run.skipped + ' حلقة من غير أجزاء اتخطّت' : '') +
+      (run.failed.length ? ' · ' + run.failed.length + ' حلقة فشلت' : '');
+    percent = 100;
+  } else if (run.stage === 'cancelled') {
+    message = 'اتلغى بعد ' + run.items.length + ' من ' + run.total +
+      ' · الملفات اللي خلصت اتحفظت';
+    percent = (run.done / run.total) * 100;
+  }
+
+  if (text) text.textContent = message;
+  const p = Math.max(0, Math.min(100, Math.round(percent)));
+  if (bar) bar.style.width = p + '%';
+  if (wrap) wrap.setAttribute('aria-valuenow', String(p));
+  if (cancel) cancel.hidden = run.finished;
+
+  if (list) {
+    const rows = run.items.map(x =>
+      '<li><span class="sl-name">' + esc(x.name) + '</span><span class="sl-meta">' +
+      (x.seconds ? fmtClock(x.seconds) + ' · ' : '') + esc(fmtSize(x.bytes)) + '</span></li>')
+      .concat(run.failed.map(x =>
+        '<li class="is-fail"><span class="sl-name">' + esc(x.name) + '</span>' +
+        '<span class="sl-meta">فشلت</span></li>'));
+    list.innerHTML = rows.join('');
+    list.hidden = !rows.length;
+  }
+}
+
+function finishSeasonRun(stage) {
+  const run = seasonRun;
+  if (!run || run.finished) return;
+  run.finished = true;
+  run.endedAt = Date.now();
+  run.stage = stage;
+  window.AnimeJoin && window.AnimeJoin.reset();
+  paintSeasonRun(true);
+  if (stage === 'done') {
+    const bytes = run.items.reduce((s, x) => s + (x.bytes || 0), 0);
+    toast('الموسم خلص: ' + run.items.length + ' ملف · ' + fmtSize(bytes));
+  }
+}
+
+function cancelSeasonDownload() {
+  const run = seasonRun;
+  if (!run || run.finished) return;
+  run.cancelled = true;
+  try { run.ctrl.abort(); } catch (e) { /* مش مشكلة */ }
+  finishSeasonRun('cancelled');
+}
+
+/* حلقة واحدة من الموسم: نفس الضم، وبعدها قياس المدة */
+function joinSeasonEpisode(run, item, name) {
+  const parts = item.files.map(f => ({ url: proxied(f.drive_id), size: f.size || 0 }));
+  const once = left => window.AnimeJoin.join({
+    parts: parts,
+    filename: name,
+    signal: run.ctrl.signal,
+    revokeAfterMs: 20000,
+    report: (phase, info) => {
+      const cur = run.current;
+      if (!cur) return;
+      if (phase === 'engine' || phase === 'engine-core') { run.stage = 'engine'; }
+      else if (phase === 'fetch' && info) {
+        run.stage = 'fetch';
+        cur.partIndex = info.index || 0;
+        cur.percent = info.percent || 0;
+      } else if (phase === 'join') run.stage = 'join';
+      else if (phase === 'read') run.stage = 'read';
+      paintSeasonRun();
+    }
+  }).then(res => probeDuration(res.blob).then(seconds => ({
+    bytes: res.bytes, seconds: seconds, ms: res.ms
+  }))).catch(err => {
+    if (err && err.name === 'AbortError') throw err;
+    if (run.cancelled) throw err;
+    /* محاولة تانية للحلقة قبل ما نعتبرها فاشلة — الموسم مايقفش عشان حلقة */
+    if (left > 0) return sleep(800).then(() => once(left - 1));
+    throw err;
+  });
+  return once(1);
+}
+
+function startSeasonDownload() {
+  const ctx = seasonContext();
+  if (!ctx || (seasonRun && !seasonRun.finished)) return;
+  if (!(window.AnimeJoin && window.AnimeJoin.supported())) {
+    toast('ضم الأجزاء مش مدعوم في المتصفح ده');
+    return;
+  }
+  const plan = seasonPlan(ctx.season);
+  if (!plan.length) { toast('مفيش حلقات متاحة في الموسم ده'); return; }
+
+  const ctrl = new AbortController();
+  const run = {
+    key: ctx.key,
+    anime: ctx.anime,
+    season: ctx.season,
+    seasonIdx: ctx.seasonIdx,
+    total: plan.length,
+    skipped: ctx.season.episodes.length - plan.length,
+    done: 0,
+    items: [],
+    failed: [],
+    current: null,
+    stage: 'engine',
+    ctrl: ctrl,
+    cancelled: false,
+    finished: false,
+    startedAt: Date.now(),
+    endedAt: 0,
+    peakHeap: 0
+  };
+  seasonRun = run;
+
+  /* قياس بسيط للذاكرة: أعلى قيمة heap أثناء التشغيل */
+  const memTimer = setInterval(() => {
+    if (window.performance && performance.memory) {
+      run.peakHeap = Math.max(run.peakHeap, performance.memory.usedJSHeapSize || 0);
+    }
+    if (run.finished) clearInterval(memTimer);
+  }, 700);
+
+  paintSeasonRun(true);
+
+  const step = () => {
+    if (run.finished) return;
+    if (run.cancelled) return finishSeasonRun('cancelled');
+    if (run.done >= plan.length) return finishSeasonRun('done');
+
+    const item = plan[run.done];
+    const name = episodeFileName(ctx.anime, ctx.season, item.episode, item.track.quality);
+    run.current = { index: run.done, name: name, parts: item.files.length, partIndex: 0, percent: 0 };
+    run.stage = 'engine';
+    paintSeasonRun(true);
+
+    joinSeasonEpisode(run, item, name).then(res => {
+      run.items.push({ name: name, bytes: res.bytes, seconds: res.seconds, parts: item.files.length });
+      run.done += 1;
+      run.current = null;
+      run.stage = 'between';
+      paintSeasonRun(true);
+    }).catch(err => {
+      if (run.cancelled || (err && err.name === 'AbortError')) return finishSeasonRun('cancelled');
+      run.failed.push({ name: name, message: (err && err.message) || 'خطأ' });
+      run.done += 1;
+      run.current = null;
+      run.stage = 'between';
+      paintSeasonRun(true);
+    }).then(() => {
+      if (run.finished) return;
+      if (run.cancelled) return finishSeasonRun('cancelled');
+      /* نقفل مشغّل الضم بعد كل حلقة: الذاكرة اللي شالها تتحرر قبل اللي بعدها */
+      window.AnimeJoin.reset();
+      setTimeout(step, 400);
+    });
+  };
+  step();
+}
+
+window.AnimeSeason = {
+  start: startSeasonDownload,
+  cancel: cancelSeasonDownload,
+  run: () => seasonRun
+};
 
 /* ---------- الحفظ في المتصفح ---------- */
 function rememberProgress(anime, seasonIdx, epNumber) {
@@ -1014,6 +1306,9 @@ function wireEvents() {
     const route = state.route;
 
     if (e.target.closest('[data-back]')) { go('#/'); return; }
+
+    if (e.target.closest('#dlSeasonFull')) { startSeasonDownload(); return; }
+    if (e.target.closest('#seasonCancel')) { cancelSeasonDownload(); return; }
 
     const seasonBtn = e.target.closest('[data-season]');
     if (seasonBtn) { go('#/a/' + route.animeIdx + '/s/' + seasonBtn.dataset.season); return; }

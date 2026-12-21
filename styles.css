@@ -688,3 +688,29 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
   background:linear-gradient(90deg,var(--accent),var(--accent-2));
   transition:width .25s ease;
 }
+
+/* ============ تحميل الموسم كامل (ملف واحد لكل حلقة) ============ */
+.btn.sm{height:30px;padding:0 11px;font-size:var(--fs-2xs);border-radius:9px}
+.btn.sm::before{width:11px;height:11px}
+.episodes-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.season-run{
+  margin-top:12px;padding:11px 13px;
+  border-radius:var(--radius-m);border:1px solid var(--line-2);background:var(--surface-2);
+}
+.season-list{
+  list-style:none;margin:10px 0 0;padding:0;
+  display:flex;flex-direction:column;gap:5px;
+  max-height:158px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;
+}
+.season-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:5px 8px;border-radius:8px;background:rgba(255,255,255,.03);
+  font-size:var(--fs-2xs);color:var(--text-2);
+}
+.season-list .sl-name{
+  direction:ltr;text-align:left;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.season-list .sl-meta{flex:0 0 auto;color:var(--dim);font-variant-numeric:tabular-nums}
+.season-list li.is-fail{border:1px solid rgba(242,86,111,.35)}
+.season-list li.is-fail .sl-meta{color:var(--accent)}

@@ -57,6 +57,8 @@
     }).catch(function () { /* المشغّل ما اتحمّلش أصلاً */ });
   }
 
+  /* بنجهّز المخزن بحجم الجزء مقدّمًا (لو السيرفر باعت الطول)، فالنسخة
+     الواحدة بس هي اللي بتتشال في الذاكرة بدل نسختين */
   function fetchWithProgress(url, onBytes, signal) {
     return fetch(url, { signal: signal }).then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -69,21 +71,32 @@
         });
       }
       var reader = res.body.getReader();
+      var buf = total > 0 ? new Uint8Array(total) : null;
       var chunks = [];
       var received = 0;
+      function finish() {
+        if (buf && received === buf.length) return buf;
+        if (buf && received < buf.length) return buf.slice(0, received);
+        var out = new Uint8Array(received);
+        var at = 0;
+        for (var i = 0; i < chunks.length; i++) {
+          out.set(chunks[i], at);
+          at += chunks[i].length;
+        }
+        return out;
+      }
       function pump() {
         return reader.read().then(function (step) {
-          if (step.done) {
-            var out = new Uint8Array(received);
-            var at = 0;
-            for (var i = 0; i < chunks.length; i++) {
-              out.set(chunks[i], at);
-              at += chunks[i].length;
-            }
-            return out;
+          if (step.done) return finish();
+          var value = step.value;
+          if (buf && received + value.length <= buf.length) {
+            buf.set(value, received);
+          } else {
+            /* الطول اللي السيرفر قاله مش مظبوط: نكمّل بالطريقة العادية */
+            if (buf) { chunks.push(buf.subarray(0, received)); buf = null; }
+            chunks.push(value);
           }
-          chunks.push(step.value);
-          received += step.value.length;
+          received += value.length;
           onBytes(received, total);
           return pump();
         });
@@ -157,8 +170,9 @@
           document.body.appendChild(a);
           a.click();
           a.remove();
-          setTimeout(function () { URL.revokeObjectURL(url); }, 5 * 60 * 1000);
-          return { bytes: blob.size, ms: Date.now() - startedAt, parts: parts.length };
+          var keepFor = Number(opts.revokeAfterMs) > 0 ? Number(opts.revokeAfterMs) : 5 * 60 * 1000;
+          setTimeout(function () { URL.revokeObjectURL(url); }, keepFor);
+          return { bytes: blob.size, ms: Date.now() - startedAt, parts: parts.length, blob: blob };
         });
       });
     }).catch(function (err) {

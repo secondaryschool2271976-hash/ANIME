@@ -711,6 +711,6 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
   direction:ltr;text-align:left;min-width:0;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums;
 }
-.season-list .sl-meta{flex:0 0 auto;color:var(--dim);font-variant-numeric:tabular-nums}
+.season-list .sl-meta{flex:0 0 auto;color:var(--dim);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
 .season-list li.is-fail{border:1px solid rgba(242,86,111,.35)}
 .season-list li.is-fail .sl-meta{color:var(--accent)}

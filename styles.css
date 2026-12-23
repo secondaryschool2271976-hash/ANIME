@@ -715,7 +715,7 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
 .season-list li.is-fail{border:1px solid rgba(242,86,111,.35)}
 .season-list li.is-fail .sl-meta{color:var(--accent)}
 
-/* settings sheet + hidden section */
+/* settings sheet */
 .sheet{position:fixed;inset:0;z-index:80}
 .sheet[hidden]{display:none}
 .sheet-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.55)}
@@ -724,8 +724,3 @@ main{max-width:var(--shell);margin:0 auto;padding:26px var(--gutter) 64px;min-he
 .sheet-body{display:grid;gap:8px}
 .sheet-row{display:block;width:100%;text-align:start;background:rgba(255,255,255,.05);border:0;border-radius:12px;padding:12px 14px;color:inherit;font:inherit;text-decoration:none;cursor:pointer}
 .sheet-foot{margin-top:14px;text-align:center;opacity:.45;font-size:12px}
-.sheet-foot span{cursor:default;-webkit-user-select:none;user-select:none}
-.secret-form{margin-top:12px;gap:10px}
-.secret-form input{width:100%;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.35);color:inherit;font:inherit}
-.secret-msg{margin:0;min-height:18px;font-size:13px;opacity:.8}
-.secret-view .grid{margin-top:12px}
